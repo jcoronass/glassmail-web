@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlassMail — Private, Fast Android Email Client powered by Rust</title>
+  <meta name="description" content="GlassMail is a private, fast Android email client powered by Rust. Connect Gmail, Outlook, and IMAP/POP3 directly from your device with local AES-256-GCM encryption and zero intermediary servers." />
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-accent: #0f172a;
+      --glass: rgba(255, 255, 255, 0.06);
+      --glass-border: rgba(255, 255, 255, 0.14);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --secondary: #818cf8;
+      --emerald: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.18), transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(129, 140, 248, 0.18), transparent 42%),
+        radial-gradient(circle at 50% 85%, rgba(52, 211, 153, 0.10), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px;
+      padding: 14px 20px;
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      margin-bottom: 44px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.15rem; color: var(--text); }
+    .brand-badge {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      display: grid; place-items: center; font-weight: 800; color: #070b14;
+    }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.95rem; }
+    nav a { color: var(--muted); font-weight: 500; }
+    nav a:hover { color: var(--text); }
+    .hero {
+      text-align: center;
+      padding: 46px 24px;
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      border-radius: 24px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      margin-bottom: 36px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--emerald);
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 2.9rem);
+      line-height: 1.18;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #ffffff 30%, #7dd3fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p { max-width: 720px; margin: 0 auto 26px; color: var(--muted); font-size: 1.08rem; }
+    .cta-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 11px 20px; border-radius: 12px;
+      font-weight: 600; font-size: 0.95rem;
+      border: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.08); color: var(--text);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #070b14; border: none;
+    }
+    .btn:hover { text-decoration: none; opacity: 0.92; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+    .card {
+      padding: 22px;
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      border-radius: 18px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .card h2 { font-size: 1.08rem; margin-bottom: 8px; color: #e2e8f0; }
+    .card p { font-size: 0.94rem; color: var(--muted); }
+    .info-box {
+      padding: 24px;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid var(--glass-border);
+      border-radius: 18px;
+      margin-bottom: 32px;
+    }
+    .info-box h2 { font-size: 1.2rem; margin-bottom: 10px; }
+    .info-box p { color: var(--muted); font-size: 0.95rem; margin-bottom: 8px; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding-top: 24px;
+      border-top: 1px solid var(--glass-border);
+    }
+    footer .links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-badge">G</div>
+        <span>GlassMail</span>
+      </div>
+      <nav aria-label="Primary Navigation">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy / Política de Privacidad</a>
+        <a href="./terms.html">Terms of Service / Condiciones del Servicio</a>
+        <a href="mailto:jcoronassd@gmail.com">Support</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="pill">Zero Intermediary Servers • Rust Core • Local Encryption</div>
+      <h1>GlassMail — Private, Fast Android Email Client powered by Rust</h1>
+      <p>
+        Connect your Gmail, Outlook, and IMAP/POP3 accounts directly from your Android device.
+        GlassMail keeps your inbox fast, organized, and strictly private with local AES-256-GCM encryption
+        and no third-party proxy servers reading your mail.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./privacy.html">Privacy Policy / Política de Privacidad</a>
+        <a class="btn" href="./terms.html">Terms of Service / Condiciones del Servicio</a>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="Core Features">
+      <article class="card">
+        <h2>Direct Provider Connections</h2>
+        <p>Connects directly from your Android phone to Gmail (Google OAuth), Outlook (Microsoft Graph), and standard IMAP/POP3/SMTP servers.</p>
+      </article>
+      <article class="card">
+        <h2>Local AES-256-GCM Encryption</h2>
+        <p>Cached emails and attachments are encrypted locally on-device with AES-256-GCM keys protected by Android Keystore, alongside EncryptedSharedPreferences for OAuth tokens.</p>
+      </article>
+      <article class="card">
+        <h2>Zero Intermediary Servers</h2>
+        <p>GlassMail operates no backend mail relay or cloud storage. Your credentials, OAuth tokens, and messages never pass through developer-operated servers.</p>
+      </article>
+      <article class="card">
+        <h2>Smart Categories &amp; Auto-Unsubscribe</h2>
+        <p>Powered by a high-speed Rust engine for instant local categorization, inbox triage, and one-tap auto-unsubscribe without shipping your data off-device.</p>
+      </article>
+    </section>
+
+    <section class="info-box">
+      <h2>Google API &amp; Privacy Commitment</h2>
+      <p>
+        GlassMail requests only the permissions required to sync, read, organize, and send your email directly from your Android device.
+        Our use of Google API data strictly complies with the Google API Services User Data Policy, including Limited Use requirements.
+      </p>
+      <p>
+        Developer Support &amp; Inquiries: <a href="mailto:jcoronassd@gmail.com">jcoronassd@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <div class="links">
+        <a href="./privacy.html">Privacy Policy / Política de Privacidad</a>
+        <a href="./terms.html">Terms of Service / Condiciones del Servicio</a>
+        <a href="mailto:jcoronassd@gmail.com">jcoronassd@gmail.com</a>
+      </div>
+      <p>&copy; 2026 GlassMail. Built with Rust for Android.</p>
+    </footer>
+  </div>
+</body>
+</html>
