@@ -1,11 +1,14 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.3",
+  "versionCode": 6,
+  "versionName": "1.2.4",
   "releaseDate": "16 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.3/GlassMail.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.4/GlassMail.apk",
   "changelog": [
-    "Corrección del actualizador: abre directamente el ajuste «Permitir desde esta fuente» de Android",
-    "Reanuda automáticamente la instalación del APK al volver de Ajustes (incluso si Android reinicia la app)",
-    "Limpieza en «Sincronización y bandeja» y opción «Todos» por cuenta"
+    "Los enlaces dentro de los correos ahora se abren directamente en tu navegador (y mailto:/tel: en sus apps)",
+    "Botón «Cargar imágenes» siempre disponible en boletines con imágenes bloqueadas y lector HTML sin parpadeos",
+    "Ventana de Redactar opaca y nítida en modo oscuro OLED, sin aviso falso al cancelar un correo vacío",
+    "Responder a todos rellena automáticamente Cc: y Reenviar incluye el texto completo del correo",
+    "Respuesta rápida desde notificaciones enviada al instante y arranque en frío sin destello claro",
+    "Buscador con enfoque automático y retorno exacto a tus resultados al volver atrás"
   ]
 }
