@@ -1,13 +1,11 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.1",
+  "versionCode": 4,
+  "versionName": "1.2.2",
   "releaseDate": "16 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.1/GlassMail.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.2/GlassMail.apk",
   "changelog": [
-    "Nuevo icono GlassMail más limpio y minimalista (sin diamante ni destello de IA)",
-    "Nueva opción «Todos» para descargar todos los correos de cada cuenta (Gmail, Outlook, IMAP y POP3)",
-    "Sincronización completa paginada e incremental ultrarrápida en Rust",
-    "Bandejas ampliadas hasta 5.000 hilos por carpeta con búsqueda instantánea",
-    "Actualizador integrado desde GitHub con aviso automático de novedades"
+    "Limpieza en «Sincronización y bandeja»: se elimina el ajuste duplicado de cantidad de correos (se gestiona individualmente en cada cuenta)",
+    "Conserva la opción «Todos» y el selector 20–200 correos dentro de cada cuenta en Ajustes → Cuentas",
+    "Nuevo icono minimalista de GlassMail y actualizador automático desde GitHub"
   ]
 }
