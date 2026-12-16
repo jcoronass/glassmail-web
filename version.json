@@ -1,0 +1,15 @@
+{
+  "versionCode": 2,
+  "versionName": "1.2.0",
+  "releaseDate": "16 dic 2026",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.0/GlassMail.apk",
+  "changelog": [
+    "Nuevo nombre GlassMail e icono adaptativo de cristal líquido",
+    "Modo oscuro OLED negro puro (#000000) con tarjetas grafito ahumado",
+    "Bandejas colapsables por cuenta, modo Editar y Bandeja Unificada al abrir",
+    "Ajustes individuales por cuenta (20–200 correos, firma y sincronización)",
+    "Resumen local Rust completo sin cortes y soporte POP3 sobre TLS",
+    "Corrección de correos enviados en bandeja, notificaciones duplicadas y leído/no leído",
+    "Actualizador integrado desde GitHub con aviso automático de novedades"
+  ]
+}
