@@ -1,11 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "1.2.6",
+  "versionCode": 9,
+  "versionName": "1.2.7",
   "releaseDate": "16 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.6/GlassMail.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.7/GlassMail-v1.2.7.apk",
   "changelog": [
-    "Nuevo icono minimalista de GlassMail: fondo blanco puro con solo el sobre",
-    "Sección «Prioritarios» colapsable en la lista de correos con contador en tiempo real",
-    "Sincronización fiable en segundo plano con la app cerrada y persistencia blindada de cuentas"
+    "Tarjeta flotante «Deshacer» (5 s) al archivar o eliminar correos por botón o deslizando",
+    "Sincronización incremental en paralelo hasta 10× más rápida y notificaciones fiables en segundo plano",
+    "Modo batería inteligente nivel Thunderbird (comprobación ultra-ligera, alarmas agrupadas y corte sin red)",
+    "Soporte bilingüe completo Español / English con cambio instantáneo en Ajustes",
+    "Corrección del cierre en primer arranque en otros móviles y botones adaptables a fuentes grandes en modo oscuro"
   ]
 }
