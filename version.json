@@ -1,11 +1,11 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.2",
+  "versionCode": 5,
+  "versionName": "1.2.3",
   "releaseDate": "16 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.2/GlassMail.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.3/GlassMail.apk",
   "changelog": [
-    "Limpieza en «Sincronización y bandeja»: se elimina el ajuste duplicado de cantidad de correos (se gestiona individualmente en cada cuenta)",
-    "Conserva la opción «Todos» y el selector 20–200 correos dentro de cada cuenta en Ajustes → Cuentas",
-    "Nuevo icono minimalista de GlassMail y actualizador automático desde GitHub"
+    "Corrección del actualizador: abre directamente el ajuste «Permitir desde esta fuente» de Android",
+    "Reanuda automáticamente la instalación del APK al volver de Ajustes (incluso si Android reinicia la app)",
+    "Limpieza en «Sincronización y bandeja» y opción «Todos» por cuenta"
   ]
 }
