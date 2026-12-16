@@ -1,13 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "1.2.7",
+  "versionCode": 10,
+  "versionName": "1.2.8",
   "releaseDate": "16 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.7/GlassMail-v1.2.7.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.8/GlassMail-v1.2.8.apk",
   "changelog": [
-    "Tarjeta flotante «Deshacer» (5 s) al archivar o eliminar correos por botón o deslizando",
-    "Sincronización incremental en paralelo hasta 10× más rápida y notificaciones fiables en segundo plano",
-    "Modo batería inteligente nivel Thunderbird (comprobación ultra-ligera, alarmas agrupadas y corte sin red)",
-    "Soporte bilingüe completo Español / English con cambio instantáneo en Ajustes",
-    "Corrección del cierre en primer arranque en otros móviles y botones adaptables a fuentes grandes en modo oscuro"
+    "Botones personalizables en notificaciones (de 0 a 3 en el orden que elijas: Marcar leído, Responder, Archivar, Eliminar, Indicador o Recordar 1 h)",
+    "Sincronización bidireccional de eliminados/archivados entre dispositivos y notificaciones fiables con pantalla apagada (WakeLock + ciclo 3–5 min)",
+    "4 acciones al deslizar estilo Spark (2 por lado: deslizamiento corto y largo con vibración háptica y pista visual)",
+    "Auto-ajuste responsivo inteligente en correos comerciales HTML (AliExpress, Amazon, Costco…) sin recortes por la derecha",
+    "Botón «Todos» en primera posición de la barra de categorías y selector de categoría por defecto al abrir"
   ]
 }
