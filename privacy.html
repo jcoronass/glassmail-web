@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy / Política de Privacidad — GlassMail</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --glass: rgba(255, 255, 255, 0.06);
+      --glass-border: rgba(255, 255, 255, 0.14);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --emerald: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(56, 189, 248, 0.15), transparent 40%),
+        radial-gradient(circle at 88% 18%, rgba(129, 140, 248, 0.15), transparent 42%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 920px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+      padding: 14px 20px; background: var(--glass); border: 1px solid var(--glass-border);
+      border-radius: 16px; margin-bottom: 30px;
+    }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.94rem; }
+    nav a { color: var(--muted); font-weight: 500; }
+    nav a:hover { color: var(--text); }
+    .card {
+      padding: 30px; background: var(--glass); border: 1px solid var(--glass-border);
+      border-radius: 20px; margin-bottom: 26px;
+    }
+    h1 { font-size: 1.9rem; margin-bottom: 8px; }
+    h2 { font-size: 1.25rem; margin: 22px 0 10px; color: #e2e8f0; }
+    p, li { color: var(--muted); font-size: 0.97rem; margin-bottom: 10px; }
+    ul { padding-left: 22px; margin-bottom: 12px; }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px; border-radius: 6px; color: #e2e8f0; font-size: 0.9em;
+    }
+    .highlight {
+      padding: 16px 18px;
+      border-left: 4px solid var(--emerald);
+      background: rgba(52, 211, 153, 0.08);
+      border-radius: 10px;
+      margin: 14px 0;
+      color: #e2e8f0;
+    }
+    footer {
+      text-align: center; color: var(--muted); font-size: 0.9rem;
+      padding-top: 20px; border-top: 1px solid var(--glass-border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <strong>GlassMail</strong>
+      <nav aria-label="Navigation">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="mailto:jcoronassd@gmail.com">jcoronassd@gmail.com</a>
+      </nav>
+    </header>
+
+    <section class="card" lang="en">
+      <h1>Privacy Policy — GlassMail</h1>
+      <p><strong>Effective Date:</strong> December 16, 2026 &bull; <strong>Developer Contact:</strong> <a href="mailto:jcoronassd@gmail.com">jcoronassd@gmail.com</a></p>
+      <p>
+        GlassMail is a privacy-first Android email client powered by Rust. Your privacy is fundamental to our architecture:
+        GlassMail connects directly from your Android device to your email providers with zero intermediary servers.
+      </p>
+
+      <h2>1. Data Accessed &amp; Permissions Used</h2>
+      <p>GlassMail accesses only the data strictly required to display, sync, organize, and send your emails directly on your Android device:</p>
+      <ul>
+        <li><strong>Google / Gmail API:</strong> <code>gmail.modify</code>, <code>gmail.send</code>, <code>userinfo.email</code>, and <code>userinfo.profile</code> — used solely to fetch, read, categorize, label/archive/delete, and send emails, and to display your account email and profile name inside the app.</li>
+        <li><strong>Microsoft Graph API (Outlook):</strong> <code>Mail.ReadWrite</code>, <code>Mail.Send</code>, and <code>User.Read</code> — used solely to display, sync, organize, and send your Outlook messages and display your account identity.</li>
+        <li><strong>IMAP / POP3 / SMTP:</strong> User-configured mail server connections run directly between your Android device and your chosen mail provider.</li>
+      </ul>
+
+      <h2>2. Zero Intermediary Servers &amp; Local On-Device Encryption</h2>
+      <p>
+        GlassMail operates <strong>no backend, relay, proxy, or cloud storage servers</strong>. All email content, metadata, and attachments remain on your device and your email provider.
+      </p>
+      <ul>
+        <li>All cached email data is encrypted locally on-device using <strong>AES-256-GCM</strong> with an encryption key stored in the <strong>Android Keystore</strong>.</li>
+        <li>OAuth access and refresh tokens are stored exclusively on-device inside <strong>Android Keystore (EncryptedSharedPreferences)</strong> and are never transmitted to any third party or developer server.</li>
+      </ul>
+
+      <h2>3. Optional Generative AI &amp; Local Rust Processing</h2>
+      <p>
+        By default, email summaries, smart categorization, and auto-unsubscribe detection run <strong>100% locally in Rust</strong> on your Android device with no data leaving your phone.
+        Optional generative AI features are only enabled if you explicitly configure and supply your own third-party API key in Settings; if enabled, only the content you choose to process is sent directly from your device to your chosen AI provider.
+      </p>
+
+      <h2>4. Google API Services User Data Policy (Limited Use Disclosure)</h2>
+      <div class="highlight">
+        GlassMail's use and transfer to any other app of information received from Google APIs will adhere to Google API Services User Data Policy, including the Limited Use requirements.
+      </div>
+      <p>
+        GlassMail does not sell user data, does not use Gmail data for advertising, and does not share Google user data with third parties except as strictly requested by you when sending an email or using your own configured provider.
+      </p>
+
+      <h2>5. Data Deletion &amp; Revoking Access</h2>
+      <ul>
+        <li><strong>In-App Removal:</strong> Remove any email account inside GlassMail Settings or uninstall the app to permanently delete all locally encrypted emails, caches, and OAuth tokens from your Android device.</li>
+        <li><strong>Google Account Revocation:</strong> You can revoke GlassMail's access to your Google account at any time via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>.</li>
+      </ul>
+
+      <h2>6. Contact</h2>
+      <p>For privacy questions or support, contact the developer at <a href="mailto:jcoronassd@gmail.com">jcoronassd@gmail.com</a>.</p>
+    </section>
+
+    <section class="card" lang="es">
+      <h1>Política de Privacidad — GlassMail</h1>
+      <p><strong>Fecha de entrada en vigor:</strong> 16 de diciembre de 2026 &bull; <strong>Contacto del desarrollador:</strong> <a href="mailto:jcoronassd@gmail.com">jcoronassd@gmail.com</a></p>
+      <p>
+        GlassMail es un cliente de correo electrónico para Android centrado en la privacidad y desarrollado con Rust.
+        La aplicación se conecta directamente desde tu dispositivo Android con tus proveedores de correo, sin servidores intermediarios.
+      </p>
+
+      <h2>1. Datos a los que se accede</h2>
+      <p>GlassMail accede únicamente a los datos necesarios para mostrar, sincronizar, organizar y enviar tus correos directamente en tu dispositivo Android:</p>
+      <ul>
+        <li><strong>API de Gmail (Google):</strong> <code>gmail.modify</code>, <code>gmail.send</code>, <code>userinfo.email</code> y <code>userinfo.profile</code>, utilizados exclusivamente para leer, sincronizar, organizar y enviar tus correos y mostrar tu cuenta en la app.</li>
+        <li><strong>Microsoft Graph (Outlook):</strong> <code>Mail.ReadWrite</code>, <code>Mail.Send</code> y <code>User.Read</code>, utilizados exclusivamente para gestionar y enviar tus correos de Outlook y mostrar tu perfil de cuenta.</li>
+        <li><strong>IMAP / POP3 / SMTP:</strong> Conexión directa entre tu dispositivo y tu servidor de correo.</li>
+      </ul>
+
+      <h2>2. Cero servidores externos y cifrado local</h2>
+      <ul>
+        <li>GlassMail no utiliza servidores propios ni intermediarios para almacenar o reenviar tus correos.</li>
+        <li>Todos los correos almacenados en caché local se cifran en el dispositivo mediante <strong>AES-256-GCM</strong> con una clave protegida en <strong>Android Keystore</strong>.</li>
+        <li>Los tokens OAuth se guardan exclusivamente en <strong>Android Keystore (EncryptedSharedPreferences)</strong>.</li>
+      </ul>
+
+      <h2>3. Inteligencia Artificial opcional</h2>
+      <p>
+        De forma predeterminada, los resúmenes y la categorización inteligente se ejecutan <strong>100% en local con Rust</strong> sin salir de tu teléfono.
+        La IA generativa opcional solo se utiliza si el usuario configura explícitamente su propia clave API.
+      </p>
+
+      <h2>4. Política de Datos de Usuario de Servicios API de Google (Uso Limitado)</h2>
+      <div class="highlight">
+        GlassMail's use and transfer to any other app of information received from Google APIs will adhere to Google API Services User Data Policy, including the Limited Use requirements.
+      </div>
+      <p>
+        El uso y la transferencia a cualquier otra aplicación de la información recibida de las APIs de Google por parte de GlassMail cumplirán con la Política de Datos de Usuario de los Servicios API de Google, incluidos los requisitos de Uso Limitado (Limited Use).
+      </p>
+
+      <h2>5. Eliminación de datos y revocación de acceso</h2>
+      <p>
+        Puedes eliminar tu cuenta desde los ajustes de GlassMail (o desinstalar la app) para borrar todos los datos locales cifrados y tokens, y puedes revocar el acceso de Google en cualquier momento desde
+        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>.
+      </p>
+
+      <h2>6. Contacto</h2>
+      <p>Para cualquier consulta sobre privacidad, escribe a <a href="mailto:jcoronassd@gmail.com">jcoronassd@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      <p><a href="./index.html">Home</a> &bull; <a href="./terms.html">Terms of Service / Condiciones del Servicio</a> &bull; <a href="mailto:jcoronassd@gmail.com">jcoronassd@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
