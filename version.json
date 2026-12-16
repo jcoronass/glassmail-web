@@ -1,12 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.5",
+  "versionCode": 8,
+  "versionName": "1.2.6",
   "releaseDate": "16 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.5/GlassMail.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.6/GlassMail.apk",
   "changelog": [
-    "Sincronización en segundo plano real con la app cerrada (AlarmManager + WorkManager + reinicio automático)",
-    "Nuevo acceso directo «Sincronización en segundo plano (Batería)» en Ajustes y solicitud automática del permiso de notificaciones",
-    "Persistencia blindada de cuentas con transacciones SQLite atómicas (50x más rápido) y WAL checkpoint inmediato",
-    "Conectar una nueva cuenta de Gmail/Outlook ya no se queda cargando ni bloquea otras cuentas"
+    "Nuevo icono minimalista de GlassMail: fondo blanco puro con solo el sobre",
+    "Sección «Prioritarios» colapsable en la lista de correos con contador en tiempo real",
+    "Sincronización fiable en segundo plano con la app cerrada y persistencia blindada de cuentas"
   ]
 }
