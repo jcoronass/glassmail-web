@@ -1,11 +1,11 @@
 {
-  "versionCode": 17,
-  "versionName": "1.3.0",
+  "versionCode": 18,
+  "versionName": "1.3.1",
   "releaseDate": "17 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.3.0/GlassMail-v1.3.0.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.3.1/GlassMail-v1.3.1.apk",
   "changelog": [
-    "Sincronización incremental real (historyId en Gmail + deltaLink en Outlook), carpetas y etiquetas personalizadas con «Mover a carpeta», autocompletado de contactos, adjuntos reales al redactar/reenviar y autoguardado de borradores",
-    "Notificaciones inteligentes (filtro Todos / Solo Principal / Solo VIP y Prioritarios), bloquear remitente y silenciar hilos desde el correo abierto",
-    "Widget nativo de GlassMail para el escritorio de Android, traductor de correos en 1 toque, búsqueda remota en Gmail/Outlook, copia de seguridad (.json) de ajustes/aprendizaje IA, feedback háptico y optimizador de caché SQLite"
+    "Corregido el error «Gemini API 404 Not Found» al traducir o resumir correos: migración automática de modelos Gemini antiguos a gemini-2.5-flash con cadena de respaldo (gemini-2.5-flash → gemini-2.5-flash-lite → gemini-2.0-flash)",
+    "Traductor en 1 toque ultra-fiable: usa Gemini como motor principal y añade respaldo gratuito automático si Gemini falla o no tienes clave configurada, con tarjeta de alto contraste",
+    "Incluye todas las novedades de v1.3.0: sync incremental real, carpetas personalizadas, autocompletado + adjuntos, filtro inteligente de notificaciones, widget de escritorio y copia de seguridad (.json)"
   ]
 }
