@@ -1,12 +1,11 @@
 {
-  "versionCode": 13,
-  "versionName": "1.2.11",
+  "versionCode": 14,
+  "versionName": "1.2.12",
   "releaseDate": "17 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.11/GlassMail-v1.2.11.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.12/GlassMail-v1.2.12.apk",
   "changelog": [
-    "Seguimiento de envíos 100 % gratuito y sin APIs de pago: línea temporal automática desde tus correos (Amazon, Paack, SEUR, Correos, MRW, GLS…), consultas públicas directas sin clave (Correos, Cainiao/AliExpress, GLS e InPost) y botón directo «Ver seguimiento»",
-    "Corrección del error al escanear envíos en tus correos: respuesta ultrarrápida con Gemini (thinkingBudget: 0) y respaldo automático al escáner local gratuito en Rust para que nunca falle",
-    "Eliminada la dependencia de APIs de pago (17TRACK) y añadida opción gratuita sin tarjeta WhereParcel (1.000 envíos/mes) junto a Ship24 (10/mes)",
-    "Incluye todas las mejoras de v1.2.10: borrado sincronizado en Gmail y Outlook, limpieza de duplicados en Enviados, flechas arriba/abajo (⌃ ⌄) en el lector y pantalla de bienvenida actualizada ES/EN"
+    "Corrección del contador de Prioritarios y buzones inteligentes: ahora cuentan conversaciones exactas por hilo para que el número del badge coincida siempre al 100 % con los correos mostrados",
+    "Seguimiento de envíos 100 % gratuito y sin APIs de pago (correos + servidores públicos de Correos, Cainiao, GLS e InPost + enlace directo y WhereParcel opcional gratis)",
+    "Incluye todas las mejoras previas: borrado sincronizado en Gmail y Outlook, limpieza de duplicados en Enviados, flechas arriba/abajo (⌃ ⌄) y traducción completa ES/EN"
   ]
 }
