@@ -1,11 +1,11 @@
 {
-  "versionCode": 16,
-  "versionName": "1.2.14",
+  "versionCode": 17,
+  "versionName": "1.3.0",
   "releaseDate": "17 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.14/GlassMail-v1.2.14.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.3.0/GlassMail-v1.3.0.apk",
   "changelog": [
-    "Gran mejora de velocidad y fluidez: borrar, archivar, marcar como spam, marcar leído/no leído o completar envíos responde al instante (0 ms) sin esperar a la red",
-    "Acciones en lote hasta 8× más rápidas al borrar o archivar varios correos a la vez, ejecutando las peticiones en paralelo con botón «Deshacer» instantáneo",
-    "Motor SQLite optimizado (5 nuevos índices compuestos, contadores en 1 sola consulta y WAL rápido) + compilación Release R8 optimizada (~2× más rápida y 18 MB) + escaneo y actualización de envíos en paralelo"
+    "Sincronización incremental real (historyId en Gmail + deltaLink en Outlook), carpetas y etiquetas personalizadas con «Mover a carpeta», autocompletado de contactos, adjuntos reales al redactar/reenviar y autoguardado de borradores",
+    "Notificaciones inteligentes (filtro Todos / Solo Principal / Solo VIP y Prioritarios), bloquear remitente y silenciar hilos desde el correo abierto",
+    "Widget nativo de GlassMail para el escritorio de Android, traductor de correos en 1 toque, búsqueda remota en Gmail/Outlook, copia de seguridad (.json) de ajustes/aprendizaje IA, feedback háptico y optimizador de caché SQLite"
   ]
 }
