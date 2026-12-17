@@ -1,13 +1,14 @@
 {
-  "versionCode": 10,
-  "versionName": "1.2.8",
-  "releaseDate": "16 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.8/GlassMail-v1.2.8.apk",
+  "versionCode": 11,
+  "versionName": "1.2.9",
+  "releaseDate": "17 dic 2026",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.9/GlassMail-v1.2.9.apk",
   "changelog": [
-    "Botones personalizables en notificaciones (de 0 a 3 en el orden que elijas: Marcar leído, Responder, Archivar, Eliminar, Indicador o Recordar 1 h)",
-    "Sincronización bidireccional de eliminados/archivados entre dispositivos y notificaciones fiables con pantalla apagada (WakeLock + ciclo 3–5 min)",
-    "4 acciones al deslizar estilo Spark (2 por lado: deslizamiento corto y largo con vibración háptica y pista visual)",
-    "Auto-ajuste responsivo inteligente en correos comerciales HTML (AliExpress, Amazon, Costco…) sin recortes por la derecha",
-    "Botón «Todos» en primera posición de la barra de categorías y selector de categoría por defecto al abrir"
+    "Corrección definitiva al borrar correos en Gmail: ya no vuelven a aparecer al sincronizar (Content-Length + borrado del hilo completo + reintento OAuth)",
+    "Navegación entre mensaje anterior y siguiente dentro del lector con flechas arriba y deslizando izquierda/derecha (activable/desactivable en Ajustes)",
+    "Bandeja Prioritarios colapsada por defecto (configurable en Ajustes) + marcar/desmarcar prioritarios y corregir categorías desde el correo con aprendizaje local adaptativo",
+    "Remitentes y dominios de confianza: carga automática de imágenes y sin falsas alertas de phishing, gestionables desde el correo y en Privacidad",
+    "Cuenta predeterminada para enviar correos + GlassMail ya aparece en el menú Compartir y como app de correo predeterminada en Android (mailto:)",
+    "Seguimiento de envíos y reservas (estilo Mi Tracking) en Buzones cuando activas Gemini API, con integración real de 17TRACK y Ship24, historial en vivo, añadir manual y completar envíos"
   ]
 }
