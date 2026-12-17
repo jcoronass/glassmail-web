@@ -1,11 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "1.2.12",
+  "versionCode": 15,
+  "versionName": "1.2.13",
   "releaseDate": "17 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.12/GlassMail-v1.2.12.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.13/GlassMail-v1.2.13.apk",
   "changelog": [
-    "Corrección del contador de Prioritarios y buzones inteligentes: ahora cuentan conversaciones exactas por hilo para que el número del badge coincida siempre al 100 % con los correos mostrados",
-    "Seguimiento de envíos 100 % gratuito y sin APIs de pago (correos + servidores públicos de Correos, Cainiao, GLS e InPost + enlace directo y WhereParcel opcional gratis)",
-    "Incluye todas las mejoras previas: borrado sincronizado en Gmail y Outlook, limpieza de duplicados en Enviados, flechas arriba/abajo (⌃ ⌄) y traducción completa ES/EN"
+    "Marcar como Spam (y «No es spam») sincronizado en tiempo real con Gmail (etiqueta SPAM) y Outlook/Hotmail (Correo no deseado / junkemail)",
+    "Nueva carpeta «Spam» sincronizada en Buzones (global y por cuenta), disponible también en el correo abierto, pulsación larga, selección múltiple, gestos al deslizar y notificaciones personalizables, con botón «Deshacer»",
+    "Incluye las mejoras previas: contador exacto de Prioritarios por hilo, seguimiento de envíos 100 % gratuito sin APIs de pago y borrado sincronizado entre dispositivos"
   ]
 }
