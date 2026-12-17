@@ -1,14 +1,15 @@
 {
-  "versionCode": 11,
-  "versionName": "1.2.9",
+  "versionCode": 12,
+  "versionName": "1.2.10",
   "releaseDate": "17 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.9/GlassMail-v1.2.9.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.10/GlassMail-v1.2.10.apk",
   "changelog": [
-    "Corrección definitiva al borrar correos en Gmail: ya no vuelven a aparecer al sincronizar (Content-Length + borrado del hilo completo + reintento OAuth)",
-    "Navegación entre mensaje anterior y siguiente dentro del lector con flechas arriba y deslizando izquierda/derecha (activable/desactivable en Ajustes)",
-    "Bandeja Prioritarios colapsada por defecto (configurable en Ajustes) + marcar/desmarcar prioritarios y corregir categorías desde el correo con aprendizaje local adaptativo",
-    "Remitentes y dominios de confianza: carga automática de imágenes y sin falsas alertas de phishing, gestionables desde el correo y en Privacidad",
-    "Cuenta predeterminada para enviar correos + GlassMail ya aparece en el menú Compartir y como app de correo predeterminada en Android (mailto:)",
-    "Seguimiento de envíos y reservas (estilo Mi Tracking) en Buzones cuando activas Gemini API, con integración real de 17TRACK y Ship24, historial en vivo, añadir manual y completar envíos"
+    "Corrección definitiva de borrado sincronizado en Gmail y Outlook/Hotmail y limpieza automática de duplicados en Enviados",
+    "Navegación entre mensaje anterior y siguiente dentro del lector con flechas arriba/abajo (⌃ ⌄) y deslizando izquierda/derecha (configurable en Ajustes)",
+    "Bandeja Prioritarios colapsada por defecto (configurable) + marcar/desmarcar prioritarios y corregir categorías con aprendizaje local adaptativo",
+    "Remitentes y dominios de confianza: carga automática de imágenes y sin falsas alertas de phishing desde el correo o Privacidad",
+    "Cuenta predeterminada para enviar correos + GlassMail en el menú Compartir y como app de correo predeterminada en Android (mailto:)",
+    "Seguimiento de envíos y reservas (activable/desactivable desde Ajustes con o sin Gemini API), escaneo local + Gemini, soporte Paack y seguimiento en vivo con 17TRACK / Ship24",
+    "Pantalla de bienvenida actualizada con todas las novedades y verificación completa de traducciones español / inglés"
   ]
 }
