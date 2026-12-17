@@ -1,11 +1,11 @@
 {
-  "versionCode": 19,
-  "versionName": "1.3.2",
+  "versionCode": 20,
+  "versionName": "1.3.3",
   "releaseDate": "17 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.3.2/GlassMail-v1.3.2.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.3.3/GlassMail-v1.3.3.apk",
   "changelog": [
-    "Modelos Gemini actualizados a los oficiales vigentes (gemini-3.5-flash-lite y gemini-3.8-flash) + auto-descubrimiento dinámico (/v1beta/models) para que traducir, resumir, reescribir y escanear envíos nunca vuelvan a dar error 404",
-    "Tarjeta de traducción en 1 toque con alto contraste (claro y oscuro) + respaldo gratuito en una sola petición sin bloqueos 429",
-    "Incluye todas las mejoras de v1.3.0: sync incremental real (historyId/deltaLink), carpetas personalizadas, autocompletado + adjuntos, filtro inteligente de notificaciones, widget de escritorio y copia de seguridad (.json)"
+    "Nuevo icono minimalista con efecto cristal («Cristal hielo») por defecto sobre fondo blanco puro",
+    "Nuevo selector «Icono de la aplicación» en Ajustes → Apariencia, idioma y cristal con 4 estilos a elegir en cualquier momento: Cristal hielo, Azul Liquid Glass, Cristal en capas y Clásico azul",
+    "Incluye las mejoras previas de Gemini 3.5/3.8 + auto-descubrimiento dinámico, sync incremental real, carpetas personalizadas, notificaciones inteligentes y widget de escritorio"
   ]
 }
