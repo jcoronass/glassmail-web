@@ -1,11 +1,11 @@
 {
-  "versionCode": 15,
-  "versionName": "1.2.13",
+  "versionCode": 16,
+  "versionName": "1.2.14",
   "releaseDate": "17 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.13/GlassMail-v1.2.13.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.14/GlassMail-v1.2.14.apk",
   "changelog": [
-    "Marcar como Spam (y «No es spam») sincronizado en tiempo real con Gmail (etiqueta SPAM) y Outlook/Hotmail (Correo no deseado / junkemail)",
-    "Nueva carpeta «Spam» sincronizada en Buzones (global y por cuenta), disponible también en el correo abierto, pulsación larga, selección múltiple, gestos al deslizar y notificaciones personalizables, con botón «Deshacer»",
-    "Incluye las mejoras previas: contador exacto de Prioritarios por hilo, seguimiento de envíos 100 % gratuito sin APIs de pago y borrado sincronizado entre dispositivos"
+    "Gran mejora de velocidad y fluidez: borrar, archivar, marcar como spam, marcar leído/no leído o completar envíos responde al instante (0 ms) sin esperar a la red",
+    "Acciones en lote hasta 8× más rápidas al borrar o archivar varios correos a la vez, ejecutando las peticiones en paralelo con botón «Deshacer» instantáneo",
+    "Motor SQLite optimizado (5 nuevos índices compuestos, contadores en 1 sola consulta y WAL rápido) + compilación Release R8 optimizada (~2× más rápida y 18 MB) + escaneo y actualización de envíos en paralelo"
   ]
 }
