@@ -1,15 +1,12 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2.10",
+  "versionCode": 13,
+  "versionName": "1.2.11",
   "releaseDate": "17 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.10/GlassMail-v1.2.10.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.2.11/GlassMail-v1.2.11.apk",
   "changelog": [
-    "Corrección definitiva de borrado sincronizado en Gmail y Outlook/Hotmail y limpieza automática de duplicados en Enviados",
-    "Navegación entre mensaje anterior y siguiente dentro del lector con flechas arriba/abajo (⌃ ⌄) y deslizando izquierda/derecha (configurable en Ajustes)",
-    "Bandeja Prioritarios colapsada por defecto (configurable) + marcar/desmarcar prioritarios y corregir categorías con aprendizaje local adaptativo",
-    "Remitentes y dominios de confianza: carga automática de imágenes y sin falsas alertas de phishing desde el correo o Privacidad",
-    "Cuenta predeterminada para enviar correos + GlassMail en el menú Compartir y como app de correo predeterminada en Android (mailto:)",
-    "Seguimiento de envíos y reservas (activable/desactivable desde Ajustes con o sin Gemini API), escaneo local + Gemini, soporte Paack y seguimiento en vivo con 17TRACK / Ship24",
-    "Pantalla de bienvenida actualizada con todas las novedades y verificación completa de traducciones español / inglés"
+    "Seguimiento de envíos 100 % gratuito y sin APIs de pago: línea temporal automática desde tus correos (Amazon, Paack, SEUR, Correos, MRW, GLS…), consultas públicas directas sin clave (Correos, Cainiao/AliExpress, GLS e InPost) y botón directo «Ver seguimiento»",
+    "Corrección del error al escanear envíos en tus correos: respuesta ultrarrápida con Gemini (thinkingBudget: 0) y respaldo automático al escáner local gratuito en Rust para que nunca falle",
+    "Eliminada la dependencia de APIs de pago (17TRACK) y añadida opción gratuita sin tarjeta WhereParcel (1.000 envíos/mes) junto a Ship24 (10/mes)",
+    "Incluye todas las mejoras de v1.2.10: borrado sincronizado en Gmail y Outlook, limpieza de duplicados en Enviados, flechas arriba/abajo (⌃ ⌄) en el lector y pantalla de bienvenida actualizada ES/EN"
   ]
 }
