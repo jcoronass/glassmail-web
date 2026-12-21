@@ -1,12 +1,11 @@
 {
-  "versionCode": 25,
-  "versionName": "1.4.4",
+  "versionCode": 26,
+  "versionName": "1.4.5",
   "releaseDate": "2026-12-21",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.4/GlassMail-v1.4.4.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.5/GlassMail-v1.4.5.apk",
   "changelog": [
-    "Cápsula de correo restaurada en la Xiaomi HyperIsland (sin duplicar notificaciones): cada correo entrante se promociona directamente a la cápsula junto a la cámara en HyperOS 4",
-    "Botones de acción de HyperIsland al instante (0 ms): solucionado el fallo de HyperOS con Broadcasts mediante actividad transparente instantánea para que «Marcar leído», «Archivar», «Eliminar», «Indicador», «Recordar» y «Spam» funcionen siempre en 1 toque",
-    "«Responder» instantáneo desde HyperIsland y notificaciones: abre el hilo y el compositor al instante sin esperar al servidor para marcar como leído",
-    "Incluye también la sincronización 30× más rápida al abrir y el nuevo menú hamburguesa deslizable (☰) de Buzones"
+    "Solucionado el conflicto de Xiaomi HyperOS 4 (Android 16) entre Live Updates y HyperIsland: eliminada la marca Android 16 en dispositivos Xiaomi para que vuelva siempre el diseño nativo de la HyperIsland con sus colores y cápsula superior",
+    "Ajustado el límite oficial de Xiaomi HyperIsland a 2 botones activos (enviar 3 hacía que HyperOS descartara toda la tarjeta HyperIsland y mostrara una notificación normal)",
+    "Acciones instantáneas (0 ms) desde los 2 botones de la HyperIsland y «Responder» inmediato"
   ]
 }
