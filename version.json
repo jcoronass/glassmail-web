@@ -1,13 +1,12 @@
 {
-  "versionCode": 21,
-  "versionName": "1.4.0",
+  "versionCode": 22,
+  "versionName": "1.4.1",
   "releaseDate": "2026-12-21",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.0/GlassMail-v1.4.0.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.1/GlassMail-v1.4.1.apk",
   "changelog": [
-    "Correcciones críticas: abrir notificaciones estando en otro correo, marcado automático como leído, limpieza de notificaciones acumuladas, vista corregida en smartwatch, sincronización Outlook sin bloqueos ni filas vacías y envío HTML en Hotmail",
-    "Compositor Pro: editor Rich Text HTML (negrita, cursiva, subrayado, listas, citas, enlaces, imágenes inline), chips de destinatarios con autocompletado en Para/Cc/Cco, plantillas rápidas (/atajo) y medidor de 25 MB en adjuntos",
-    "Productividad en lectura: respuesta rápida inline al pie del hilo, tarjetas nativas de invitaciones de calendario (.ics) con Aceptar/Quizás/Rechazar, exportar/imprimir correo a PDF y nueva Galería / Centro de Adjuntos",
-    "Organización y privacidad: fijar correos arriba (Pin), vista agrupada por remitente (Sender View), Gatekeeper opcional para remitentes nuevos, limpieza automática de rastreadores en enlaces (utm_*, fbclid), escudo de enlaces sospechosos y sello SPF/DKIM/DMARC",
-    "Pulido diario y HyperIsland: integración nativa con Xiaomi HyperIsland (HyperOS 3/4) y Actualizaciones en vivo de Android 16 (correos y cuenta atrás de Deshacer envío), color por cuenta, búsqueda avanzada, App Shortcuts y modo 2 paneles"
+    "Botones personalizables en Xiaomi HyperIsland: elige de 0 a 3 botones en el orden que quieras (Marcar leído, Responder, Archivar, Eliminar, Indicador, Recordar en 1h, Spam) desde Ajustes → Notificaciones",
+    "Responder desde HyperIsland: abre directamente el hilo con el compositor listo para contestar; el resto de acciones se ejecutan al instante en 1 toque sin abrir la app",
+    "Canal HyperIsland mejorado a prioridad alta (IMPORTANCE_HIGH) para que las cápsulas y la prueba «Probar HyperIsland» floten de inmediato en HyperOS 3/4",
+    "Acceso directo a la pantalla de notificaciones de HyperOS desde «Permisos del sistema» para activar fácilmente Notificaciones flotantes e HyperIsland"
   ]
 }
