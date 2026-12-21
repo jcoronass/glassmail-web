@@ -1,11 +1,11 @@
 {
-  "versionCode": 23,
-  "versionName": "1.4.2",
+  "versionCode": 24,
+  "versionName": "1.4.3",
   "releaseDate": "2026-12-21",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.2/GlassMail-v1.4.2.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.3/GlassMail-v1.4.3.apk",
   "changelog": [
-    "Eliminada la notificación duplicada en Xiaomi HyperOS: cada correo aparece ahora una única vez como tarjeta nativa en la HyperIsland (sin el resumen duplicado de «GlassMail · Live»)",
-    "Corregido el botón repetido dentro de la tarjeta HyperIsland: desaparece el botón duplicado de la esquina superior derecha para que el remitente y el asunto ocupen todo el ancho junto a tus botones personalizados inferiores",
-    "Botones personalizables en HyperIsland (0–3 botones ordenables) con colores propios y «Responder» directo al compositor"
+    "Sincronización al abrir la app hasta 30× más rápida: Outlook/Hotmail usa ahora comprobación ultrarrápida de metadatos (~2 KB) sin descargar cientos de correos HTML en cada arranque, y el arranque usa modo incremental ligero",
+    "Nuevo menú hamburguesa deslizable (Liquid Glass) para Buzones: pulsa ☰ o desliza desde el borde izquierdo para cambiar de buzón, cuenta o carpeta sin salir de la bandeja",
+    "HyperIsland pulida: sin notificaciones duplicadas ni botones repetidos y con 0–3 botones personalizables"
   ]
 }
