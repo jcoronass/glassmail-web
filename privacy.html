@@ -75,7 +75,7 @@
 
     <section class="card" lang="en">
       <h1>Privacy Policy — GlassMail</h1>
-      <p><strong>Effective Date:</strong> December 16, 2026 &bull; <strong>Developer Contact:</strong> <a href="mailto:jcoronassd@gmail.com">jcoronassd@gmail.com</a></p>
+      <p><strong>Effective Date:</strong> December 21, 2026 &bull; <strong>Developer Contact:</strong> <a href="mailto:jcoronassd@gmail.com">jcoronassd@gmail.com</a></p>
       <p>
         GlassMail is a privacy-first Android email client powered by Rust. Your privacy is fundamental to our architecture:
         GlassMail connects directly from your Android device to your email providers with zero intermediary servers.
@@ -101,12 +101,16 @@
       <h2>3. Optional Generative AI &amp; Local Rust Processing</h2>
       <p>
         By default, email summaries, smart categorization, and auto-unsubscribe detection run <strong>100% locally in Rust</strong> on your Android device with no data leaving your phone.
-        Optional generative AI features are only enabled if you explicitly configure and supply your own third-party API key in Settings; if enabled, only the content you choose to process is sent directly from your device to your chosen AI provider.
+        Optional generative AI features (Gemini / OpenAI) are <strong>disabled by default</strong> and require you to manually configure and enter your own API key in Settings.
+        When enabled, optional AI only processes the single email or thread when you explicitly tap &ldquo;Summarize&rdquo; or &ldquo;Translate&rdquo; &mdash; never in the background and never for developing, improving, or training AI/ML models.
       </p>
 
-      <h2>4. Google API Services User Data Policy (Limited Use Disclosure)</h2>
+      <h2>4. Google API Services User Data Policy (Limited Use &amp; AI/ML Non-Training Disclosure)</h2>
       <div class="highlight">
-        GlassMail's use and transfer to any other app of information received from Google APIs will adhere to Google API Services User Data Policy, including the Limited Use requirements.
+        GlassMail's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.
+      </div>
+      <div class="highlight">
+        GlassMail does not use Google Workspace APIs (including Gmail API data) to develop, improve, or train generalized Artificial Intelligence (AI) and/or Machine Learning (ML) models.
       </div>
       <p>
         GlassMail does not sell user data, does not use Gmail data for advertising, and does not share Google user data with third parties except as strictly requested by you when sending an email or using your own configured provider.
@@ -124,7 +128,7 @@
 
     <section class="card" lang="es">
       <h1>Política de Privacidad — GlassMail</h1>
-      <p><strong>Fecha de entrada en vigor:</strong> 16 de diciembre de 2026 &bull; <strong>Contacto del desarrollador:</strong> <a href="mailto:jcoronassd@gmail.com">jcoronassd@gmail.com</a></p>
+      <p><strong>Fecha de entrada en vigor:</strong> 21 de diciembre de 2026 &bull; <strong>Contacto del desarrollador:</strong> <a href="mailto:jcoronassd@gmail.com">jcoronassd@gmail.com</a></p>
       <p>
         GlassMail es un cliente de correo electrónico para Android centrado en la privacidad y desarrollado con Rust.
         La aplicación se conecta directamente desde tu dispositivo Android con tus proveedores de correo, sin servidores intermediarios.
@@ -148,15 +152,18 @@
       <h2>3. Inteligencia Artificial opcional</h2>
       <p>
         De forma predeterminada, los resúmenes y la categorización inteligente se ejecutan <strong>100% en local con Rust</strong> sin salir de tu teléfono.
-        La IA generativa opcional solo se utiliza si el usuario configura explícitamente su propia clave API.
+        Las funciones opcionales de IA generativa (Gemini / OpenAI) están <strong>desactivadas por defecto</strong> y solo actúan sobre el correo concreto que el usuario seleccione manualmente (por ejemplo, al pulsar «Resumir» o «Traducir») si introduce su propia clave API en Ajustes — nunca en segundo plano ni para entrenar modelos.
       </p>
 
-      <h2>4. Política de Datos de Usuario de Servicios API de Google (Uso Limitado)</h2>
+      <h2>4. Política de Datos de Usuario de Servicios API de Google (Uso Limitado y no entrenamiento de IA/ML)</h2>
       <div class="highlight">
-        GlassMail's use and transfer to any other app of information received from Google APIs will adhere to Google API Services User Data Policy, including the Limited Use requirements.
+        GlassMail's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.
+      </div>
+      <div class="highlight">
+        GlassMail cumple con la <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Política de Datos de Usuario de los Servicios de la API de Google</a> (incluidos los requisitos de Uso Limitado) y <strong>no utiliza datos de las APIs de Google Workspace / Gmail para desarrollar, mejorar ni entrenar modelos generalizados de IA o aprendizaje automático (ML)</strong>.
       </div>
       <p>
-        El uso y la transferencia a cualquier otra aplicación de la información recibida de las APIs de Google por parte de GlassMail cumplirán con la Política de Datos de Usuario de los Servicios API de Google, incluidos los requisitos de Uso Limitado (Limited Use).
+        El uso y la transferencia a cualquier otra aplicación de la información recibida de las APIs de Google por parte de GlassMail cumplirán con la Política de Datos de Usuario de los Servicios API de Google, incluidos los requisitos de Uso Limitado (Limited Use). GlassMail no vende datos de usuario ni utiliza datos de Gmail para publicidad.
       </p>
 
       <h2>5. Eliminación de datos y revocación de acceso</h2>
