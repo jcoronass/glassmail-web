@@ -1,12 +1,11 @@
 {
-  "versionCode": 22,
-  "versionName": "1.4.1",
+  "versionCode": 23,
+  "versionName": "1.4.2",
   "releaseDate": "2026-12-21",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.1/GlassMail-v1.4.1.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.2/GlassMail-v1.4.2.apk",
   "changelog": [
-    "Botones personalizables en Xiaomi HyperIsland: elige de 0 a 3 botones en el orden que quieras (Marcar leído, Responder, Archivar, Eliminar, Indicador, Recordar en 1h, Spam) desde Ajustes → Notificaciones",
-    "Responder desde HyperIsland: abre directamente el hilo con el compositor listo para contestar; el resto de acciones se ejecutan al instante en 1 toque sin abrir la app",
-    "Canal HyperIsland mejorado a prioridad alta (IMPORTANCE_HIGH) para que las cápsulas y la prueba «Probar HyperIsland» floten de inmediato en HyperOS 3/4",
-    "Acceso directo a la pantalla de notificaciones de HyperOS desde «Permisos del sistema» para activar fácilmente Notificaciones flotantes e HyperIsland"
+    "Eliminada la notificación duplicada en Xiaomi HyperOS: cada correo aparece ahora una única vez como tarjeta nativa en la HyperIsland (sin el resumen duplicado de «GlassMail · Live»)",
+    "Corregido el botón repetido dentro de la tarjeta HyperIsland: desaparece el botón duplicado de la esquina superior derecha para que el remitente y el asunto ocupen todo el ancho junto a tus botones personalizados inferiores",
+    "Botones personalizables en HyperIsland (0–3 botones ordenables) con colores propios y «Responder» directo al compositor"
   ]
 }
