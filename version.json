@@ -1,11 +1,12 @@
 {
-  "versionCode": 24,
-  "versionName": "1.4.3",
+  "versionCode": 25,
+  "versionName": "1.4.4",
   "releaseDate": "2026-12-21",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.3/GlassMail-v1.4.3.apk",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.4/GlassMail-v1.4.4.apk",
   "changelog": [
-    "Sincronización al abrir la app hasta 30× más rápida: Outlook/Hotmail usa ahora comprobación ultrarrápida de metadatos (~2 KB) sin descargar cientos de correos HTML en cada arranque, y el arranque usa modo incremental ligero",
-    "Nuevo menú hamburguesa deslizable (Liquid Glass) para Buzones: pulsa ☰ o desliza desde el borde izquierdo para cambiar de buzón, cuenta o carpeta sin salir de la bandeja",
-    "HyperIsland pulida: sin notificaciones duplicadas ni botones repetidos y con 0–3 botones personalizables"
+    "Cápsula de correo restaurada en la Xiaomi HyperIsland (sin duplicar notificaciones): cada correo entrante se promociona directamente a la cápsula junto a la cámara en HyperOS 4",
+    "Botones de acción de HyperIsland al instante (0 ms): solucionado el fallo de HyperOS con Broadcasts mediante actividad transparente instantánea para que «Marcar leído», «Archivar», «Eliminar», «Indicador», «Recordar» y «Spam» funcionen siempre en 1 toque",
+    "«Responder» instantáneo desde HyperIsland y notificaciones: abre el hilo y el compositor al instante sin esperar al servidor para marcar como leído",
+    "Incluye también la sincronización 30× más rápida al abrir y el nuevo menú hamburguesa deslizable (☰) de Buzones"
   ]
 }
