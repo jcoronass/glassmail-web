@@ -1,11 +1,12 @@
 {
-  "versionCode": 26,
-  "versionName": "1.4.5",
-  "releaseDate": "2026-12-21",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.5/GlassMail-v1.4.5.apk",
+  "versionCode": 28,
+  "versionName": "1.4.7",
+  "releaseDate": "21 dic 2026",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.7/GlassMail-v1.4.7.apk",
   "changelog": [
-    "Solucionado el conflicto de Xiaomi HyperOS 4 (Android 16) entre Live Updates y HyperIsland: eliminada la marca Android 16 en dispositivos Xiaomi para que vuelva siempre el diseño nativo de la HyperIsland con sus colores y cápsula superior",
-    "Ajustado el límite oficial de Xiaomi HyperIsland a 2 botones activos (enviar 3 hacía que HyperOS descartara toda la tarjeta HyperIsland y mostrara una notificación normal)",
-    "Acciones instantáneas (0 ms) desde los 2 botones de la HyperIsland y «Responder» inmediato"
+    "Almacenamiento hasta 10x más ligero (adiós 1,26 GB): compresión Deflate + AES-256-GCM en Rust, eliminación de HTML duplicado en disco, limpieza automática de adjuntos enviados, límite de retención real según tu ajuste por cuenta, truncado de WAL y compactación automática en segundo plano al actualizar",
+    "Arranque instantáneo sin pantalla «Sin correos»: la base de datos ya no bloquea el hilo principal ni reconstruye FTS5 al abrir; carga en dos fases (<30 ms) con indicador de carga elegante",
+    "Acciones instantáneas (0 ms) y 100% fiables: eliminado el cuello de botella O(N²) en cada consulta de bandeja (nuevo índice por remitente), apertura de correos sin esperar red, guardado local inmediato (<2 ms) con escudo anti-sobrescritura de sincronizaciones en curso y sincronización remota en segundo plano",
+    "Cápsula superior de Xiaomi HyperIsland corregida (dismissIsland = false y sin caducidad de 8 s) para permanecer visible en la pantalla de inicio junto a la cámara"
   ]
 }
