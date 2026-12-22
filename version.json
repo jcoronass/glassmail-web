@@ -1,12 +1,13 @@
 {
-  "versionCode": 28,
-  "versionName": "1.4.7",
-  "releaseDate": "21 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.4.7/GlassMail-v1.4.7.apk",
+  "versionCode": 29,
+  "versionName": "1.5.0",
+  "releaseDate": "22 dic 2026",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.5.0/GlassMail-v1.5.0.apk",
+  "sha256": "12d66c52528ff2629adbde2d8153b55c77491a83842701cbc75be4a45f01b8fa",
   "changelog": [
-    "Almacenamiento hasta 10x más ligero (adiós 1,26 GB): compresión Deflate + AES-256-GCM en Rust, eliminación de HTML duplicado en disco, limpieza automática de adjuntos enviados, límite de retención real según tu ajuste por cuenta, truncado de WAL y compactación automática en segundo plano al actualizar",
-    "Arranque instantáneo sin pantalla «Sin correos»: la base de datos ya no bloquea el hilo principal ni reconstruye FTS5 al abrir; carga en dos fases (<30 ms) con indicador de carga elegante",
-    "Acciones instantáneas (0 ms) y 100% fiables: eliminado el cuello de botella O(N²) en cada consulta de bandeja (nuevo índice por remitente), apertura de correos sin esperar red, guardado local inmediato (<2 ms) con escudo anti-sobrescritura de sincronizaciones en curso y sincronización remota en segundo plano",
-    "Cápsula superior de Xiaomi HyperIsland corregida (dismissIsland = false y sin caducidad de 8 s) para permanecer visible en la pantalla de inicio junto a la cámara"
+    "Nuevo diseño interactivo en Ajustes de Notificaciones y Xiaomi HyperIsland: toca directamente cualquier botón de la vista previa para cambiar su acción, intercambiar el orden o quitarlo",
+    "Nuevo identificador oficial com.glassmail.app con firma de lanzamiento permanente y canales separados (GitHub con auto-actualizador y donaciones, y Google Play)",
+    "Sección de donaciones (PayPal, Ko-fi y GitHub Sponsors) en el canal GitHub",
+    "Nota: al cambiar a com.glassmail.app se instala como app independiente junto a la v1.4.x anterior"
   ]
 }
