@@ -1,13 +1,15 @@
 {
-  "versionCode": 29,
-  "versionName": "1.5.0",
-  "releaseDate": "22 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.5.0/GlassMail-v1.5.0.apk",
-  "sha256": "12d66c52528ff2629adbde2d8153b55c77491a83842701cbc75be4a45f01b8fa",
+  "versionCode": 30,
+  "versionName": "1.6.0",
+  "releaseDate": "24 dic 2026",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.6.0/GlassMail-v1.6.0.apk",
+  "sha256": "a925141951b18a0ed76ada12f1fcad28e72fc59b31fa37db95674258d3fe6cc1",
   "changelog": [
-    "Nuevo diseño interactivo en Ajustes de Notificaciones y Xiaomi HyperIsland: toca directamente cualquier botón de la vista previa para cambiar su acción, intercambiar el orden o quitarlo",
-    "Nuevo identificador oficial com.glassmail.app con firma de lanzamiento permanente y canales separados (GitHub con auto-actualizador y donaciones, y Google Play)",
-    "Sección de donaciones (PayPal, Ko-fi y GitHub Sponsors) en el canal GitHub",
-    "Nota: al cambiar a com.glassmail.app se instala como app independiente junto a la v1.4.x anterior"
+    "Dock superior compacto con efecto glass al deslizar (activado por defecto y configurable)",
+    "Tipos de fuente y tamaños de lectura con vista previa y opción para correos HTML",
+    "Gesto de pellizco (pinch-to-zoom) suavizado en el lector de correos",
+    "Nuevo Control Antispam completo con sensibilidad, bloqueos, lista blanca VIP y análisis bajo demanda",
+    "Nuevo Editor de Firmas enriquecido con plantillas, barra de formato, ampliar y asignación por cuenta",
+    "Traducción en ventana flotante Liquid Glass (estilo Nuevo correo) y opción de agrupar conversaciones"
   ]
 }
