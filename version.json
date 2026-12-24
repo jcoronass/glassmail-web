@@ -1,13 +1,10 @@
 {
-  "versionCode": 32,
-  "versionName": "1.6.2",
+  "versionCode": 33,
+  "versionName": "1.6.3",
   "releaseDate": "24 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.6.2/GlassMail-v1.6.2.apk",
-  "sha256": "ffa933a6f29eb6ae1d5bf8702f873b63c83c9b1f280e5960576cfa4d020200a8",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.6.3/GlassMail-v1.6.3.apk",
+  "sha256": "264525e663011f980d4fb6f645306c3ff70d67f757f4cfeff61ce28be4e1864b",
   "changelog": [
-    "Vista previa de correos limpia (entidades HTML decodificadas y sin líneas '...' sueltas)",
-    "Etiqueta «Remitente sospechoso» pulsable en la bandeja para confiar en 1 toque",
-    "Firmas enriquecidas conectadas al compositor según modo (Correos nuevos / Contestaciones / Todos)",
-    "Limpieza de iconos AutoMirrored y paquete Google Play AAB sincronizado"
+    "Corregido el salto excesivo del teclado en Nuevo correo (barra superior y barra de formato alineadas correctamente)"
   ]
 }
