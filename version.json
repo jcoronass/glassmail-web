@@ -1,12 +1,13 @@
 {
-  "versionCode": 31,
-  "versionName": "1.6.1",
+  "versionCode": 32,
+  "versionName": "1.6.2",
   "releaseDate": "24 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.6.1/GlassMail-v1.6.1.apk",
-  "sha256": "6c1da7d905213e01b1ba4f0d5f49cacdf550922713148f0a9f2b015c414519f4",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.6.2/GlassMail-v1.6.2.apk",
+  "sha256": "ffa933a6f29eb6ae1d5bf8702f873b63c83c9b1f280e5960576cfa4d020200a8",
   "changelog": [
-    "Barra única compacta (Categorías + Filtros rápidos) que se oculta al deslizar (+110 dp de espacio)",
-    "Dock superior cristal pulido (corregido recorte del botón ⋯)",
-    "Corregido cierre inesperado al abrir Firmas por cuenta"
+    "Vista previa de correos limpia (entidades HTML decodificadas y sin líneas '...' sueltas)",
+    "Etiqueta «Remitente sospechoso» pulsable en la bandeja para confiar en 1 toque",
+    "Firmas enriquecidas conectadas al compositor según modo (Correos nuevos / Contestaciones / Todos)",
+    "Limpieza de iconos AutoMirrored y paquete Google Play AAB sincronizado"
   ]
 }
