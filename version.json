@@ -1,10 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "1.6.3",
+  "versionCode": 34,
+  "versionName": "1.6.4",
   "releaseDate": "24 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.6.3/GlassMail-v1.6.3.apk",
-  "sha256": "264525e663011f980d4fb6f645306c3ff70d67f757f4cfeff61ce28be4e1864b",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.6.4/GlassMail-v1.6.4.apk",
+  "sha256": "db7af70895e391923c4900891435b7c0d52f21235a8a29bfc4c959feb53bfa71",
   "changelog": [
-    "Corregido el salto excesivo del teclado en Nuevo correo (barra superior y barra de formato alineadas correctamente)"
+    "Dock superior flotante con efecto Liquid Glass real (los correos pasan por debajo de la cápsula)",
+    "Nueva píldora desplegable «Todos ▾» dentro del dock compacto para cambiar Categorías y Filtros rápidos al vuelo"
   ]
 }
