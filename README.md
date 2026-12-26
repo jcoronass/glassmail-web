@@ -7,6 +7,20 @@
 
 ---
 
+## Capturas (modo demo)
+
+<table>
+  <tr>
+    <td align="center"><img src="./screenshots/mailboxes-demo.png" alt="Buzones inteligentes" width="180" /><br /><sub><b>Buzones inteligentes</b></sub></td>
+    <td align="center"><img src="./screenshots/notifications-demo.png" alt="Vista previa interactiva" width="180" /><br /><sub><b>Vista previa interactiva</b></sub></td>
+    <td align="center"><img src="./screenshots/notifications-picker-demo.png" alt="Botones editables al toque" width="180" /><br /><sub><b>Botones editables al toque</b></sub></td>
+    <td align="center"><img src="./screenshots/hyperisland-demo.png" alt="Xiaomi HyperIsland" width="180" /><br /><sub><b>Xiaomi HyperIsland</b></sub></td>
+    <td align="center"><img src="./screenshots/updates-support-demo.png" alt="Actualizaciones y apoyo" width="180" /><br /><sub><b>Actualizaciones y apoyo</b></sub></td>
+  </tr>
+</table>
+
+---
+
 ## Download (v1.8.0)
 
 - **APK Download (20.12 MB):** [`GlassMail-v1.8.0.apk`](https://github.com/jcoronass/glassmail-web/releases/download/v1.8.0/GlassMail-v1.8.0.apk)
