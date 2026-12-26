@@ -1,12 +1,12 @@
 {
-  "versionCode": 37,
-  "versionName": "1.7.2",
+  "versionCode": 38,
+  "versionName": "1.8.0",
   "releaseDate": "26 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.7.2/GlassMail-v1.7.2.apk",
-  "sha256": "5b8b341186ffd1036834a1ed0f725c7d3678d02b1e78a3b4341ded91340d2811",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.8.0/GlassMail-v1.8.0.apk",
+  "sha256": "41c1978f0c6e24f0a96a2f074e3c32c7a0bf0cc06624a1c60886f44e901d6c1a",
   "changelog": [
-    "Eliminado el recuadro oscuro de pulsación en el desplegable de Prioritarios",
-    "Animaciones con físicas de resorte tipo iOS y flecha giratoria suave en Prioritarios",
-    "Transiciones fluidas en el dock superior cristal (Todos ▾, lupa y barra de filtros)"
+    "Transiciones laterales push/pop estilo iOS en todos los submenús de Ajustes",
+    "Grupos por remitente (Sender View) y Prioritarios sin recuadro oscuro, con resorte y flecha giratoria",
+    "Dock superior cristal con transiciones sedosas y paquete Google Play AAB sincronizado"
   ]
 }
