@@ -1,60 +1,112 @@
-# GlassMail for Android
+# GlassMail — El cliente de correo Liquid Glass para Android
 
-**Fast, privacy-first Android email client** for Gmail, Outlook/Hotmail, and IMAP/SMTP with a **Liquid Glass** interface, native **Rust** core, and local **AES-256-GCM** encryption.
+> **Privacidad real, velocidad de Rust y diseño Liquid Glass en modo claro y oscuro.**  
+> Sin servidores propios · Sin anuncios · Sin rastreadores · Conexión directa cifrada.
 
-- **Official Website:** https://jcoronass.github.io/glassmail-web/
-- **Latest Version:** **GlassMail v1.8.0** (Build 38 · `com.glassmail.app` · Android 8.0+)
+[![Última versión](https://img.shields.io/github/v/release/jcoronass/glassmail-web?label=Versi%C3%B3n&color=0b6ef6)](https://github.com/jcoronass/glassmail-web/releases/latest)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://github.com/jcoronass/glassmail-web/releases/latest)
+[![Motor Rust](https://img.shields.io/badge/Motor-Rust%20%2B%20UniFFI-DEA584?logo=rust&logoColor=white)](https://jcoronass.github.io/glassmail-web/)
+[![Web oficial](https://img.shields.io/badge/Web%20oficial-jcoronass.github.io-7c3aed)](https://jcoronass.github.io/glassmail-web/)
 
----
-
-## Capturas (modo demo)
-
-<table>
-  <tr>
-    <td align="center"><img src="./screenshots/mailboxes-demo.png" alt="Buzones inteligentes" width="180" /><br /><sub><b>Buzones inteligentes</b></sub></td>
-    <td align="center"><img src="./screenshots/notifications-demo.png" alt="Vista previa interactiva" width="180" /><br /><sub><b>Vista previa interactiva</b></sub></td>
-    <td align="center"><img src="./screenshots/notifications-picker-demo.png" alt="Botones editables al toque" width="180" /><br /><sub><b>Botones editables al toque</b></sub></td>
-    <td align="center"><img src="./screenshots/hyperisland-demo.png" alt="Xiaomi HyperIsland" width="180" /><br /><sub><b>Xiaomi HyperIsland</b></sub></td>
-    <td align="center"><img src="./screenshots/updates-support-demo.png" alt="Actualizaciones y apoyo" width="180" /><br /><sub><b>Actualizaciones y apoyo</b></sub></td>
-  </tr>
-</table>
+🌐 **[Visita la web comercial completa y guía interactiva →](https://jcoronass.github.io/glassmail-web/)**  
+⬇ **[Descargar GlassMail v1.8.0 APK (20,12 MB)](https://github.com/jcoronass/glassmail-web/releases/download/v1.8.0/GlassMail-v1.8.0.apk)**
 
 ---
 
-## Download (v1.8.0)
+## ✨ Guía visual de características (v1.8.0 · Datos demo)
 
-- **APK Download (20.12 MB):** [`GlassMail-v1.8.0.apk`](https://github.com/jcoronass/glassmail-web/releases/download/v1.8.0/GlassMail-v1.8.0.apk)
-- **Release Notes & All Versions:** [`v1.8.0` Release](https://github.com/jcoronass/glassmail-web/releases/tag/v1.8.0) · [All Releases](https://github.com/jcoronass/glassmail-web/releases)
+Todas las capturas han sido tomadas en **GlassMail v1.8.0** en español utilizando un entorno de demostración 100 % sintético (cero correos personales).
+
+### 1. Bandeja Unificada y Dock flotante Liquid Glass
+Unifica tus cuentas de **Gmail (OAuth 2.0)**, **Outlook/Hotmail** e **IMAP/SMTP** con categorías inteligentes, filtros rápidos, sección desplegable **Prioritarios (IA)** y copia en 1 toque de códigos OTP (2FA). Al deslizar, la cabecera se compacta en una **cápsula flotante de cristal** con el menú `Todos ▾`, búsqueda y selección múltiple.
+
+| Modo Claro | Modo Oscuro | Dock flotante (Claro) | Dock flotante (Oscuro) |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/light-inbox.png" width="210" alt="Bandeja Unificada Claro" /> | <img src="screenshots/dark-inbox.png" width="210" alt="Bandeja Unificada Oscuro" /> | <img src="screenshots/light-dock.png" width="210" alt="Dock flotante Claro" /> | <img src="screenshots/dark-dock.png" width="210" alt="Dock flotante Oscuro" /> |
+
+---
+
+### 2. Lector avanzado, Privacidad Rust y SPF/DKIM/DMARC
+El motor nativo en **Rust** bloquea rastreadores antes de renderizar el correo, muestra el sello **Remitente verificado (SPF/DKIM/DMARC)**, añade botones inteligentes (*Seguir envío*, *Calendario*, *PDF / Imprimir*, *Fijar*), **traducción en ventana flotante** y **respuestas rápidas inline**.
+
+| Modo Claro | Modo Oscuro |
+| :---: | :---: |
+| <img src="screenshots/light-reader.png" width="240" alt="Lector de correos Claro" /> | <img src="screenshots/dark-reader.png" width="240" alt="Lector de correos Oscuro" /> |
+
+---
+
+### 3. Búsqueda instantánea SQLite FTS5
+Encuentra cualquier correo, factura o adjunto en milisegundos gracias al índice **FTS5** local en Rust, con filtros combinables por cuenta, estado (*No leídos*, *Con indicador*, *Con adjuntos*) y rango de fechas (*Hoy*, *7 días*, *30 días*, *Este año*).
+
+<p align="center">
+  <img src="screenshots/light-search.png" width="250" alt="Búsqueda instantánea FTS5" />
+</p>
+
+---
+
+### 4. Notificaciones interactivas y Xiaomi HyperIsland en vivo
+Personaliza los botones de las notificaciones tocándolos directamente sobre la vista previa en tiempo real. Incluye integración nativa con la **Xiaomi HyperIsland (HyperOS 3/4)** y **Android 16 Live Updates**.
+
+| Modo Claro | Modo Oscuro |
+| :---: | :---: |
+| <img src="screenshots/light-hyperisland.png" width="240" alt="HyperIsland y notificaciones Claro" /> | <img src="screenshots/dark-hyperisland.png" width="240" alt="HyperIsland y notificaciones Oscuro" /> |
+
+---
+
+### 5. Control Antispam profesional
+Escudo antispam local con **4 niveles de sensibilidad**, penalización automática para fallos SPF/DKIM/DMARC, bloqueo por remitente/dominio/asunto/palabra clave, lista blanca **VIP** y análisis silencioso automático tras sincronizar.
+
+| Modo Claro | Modo Oscuro |
+| :---: | :---: |
+| <img src="screenshots/light-antispam.png" width="240" alt="Control Antispam Claro" /> | <img src="screenshots/dark-antispam.png" width="240" alt="Control Antispam Oscuro" /> |
+
+---
+
+### 6. Editor de Firmas HTML por cuenta
+Plantillas *Corporativa*, *Minimalista* y *En blanco* con tipografías, formato enriquecido, asignación por cuenta y selección de modo (*Correos nuevos*, *Contestaciones* o *Todos*).
+
+<p align="center">
+  <img src="screenshots/light-signatures.png" width="250" alt="Editor de firmas HTML" />
+</p>
+
+---
+
+### 7. Actualizaciones OTA y apoyo al desarrollo
+La edición de GitHub integra comprobador de actualizaciones firmadas con R8 activado (**20,12 MB**) y notas de versión.
+
+| Modo Claro | Modo Oscuro |
+| :---: | :---: |
+| <img src="screenshots/light-updates.png" width="240" alt="Actualizaciones Claro" /> | <img src="screenshots/dark-updates.png" width="240" alt="Actualizaciones Oscuro" /> |
+
+---
+
+## 🔒 Seguridad y arquitectura
+
+- **0 servidores propios:** conexión directa TLS/IMAP/SMTP y OAuth 2.0 (PKCE).
+- **Motor Rust (UniFFI):** parseo MIME, FTS5, antispam y red con seguridad de memoria.
+- **AES-256-GCM + Android Keystore:** credenciales y tokens cifrados localmente.
+- **Limpieza de rastreadores:** eliminación automática de `utm_*`, `fbclid`, `gclid` y aviso ante enlaces engañosos.
+
+---
+
+## 📦 Descarga e integridad (v1.8.0 · Build 38)
+
+- **APK (GitHub):** [GlassMail-v1.8.0.apk](https://github.com/jcoronass/glassmail-web/releases/download/v1.8.0/GlassMail-v1.8.0.apk) (`20,12 MB`)
 - **SHA-256:** `41c1978f0c6e24f0a96a2f074e3c32c7a0bf0cc06624a1c60886f44e901d6c1a`
+- **Google Play:** Próximamente como app de pago único (sin autoactualizador ni enlaces externos).
 
 ---
 
-## Highlights & Features
+## 💙 Apoya el desarrollo
 
-- **Liquid Glass UI & Smart Dock:** Translucent floating top/bottom docks with smooth scroll collapse, `Todos ▾` filter pill, and iOS-style lateral *push/pop* transitions in Settings.
-- **Spring Physics & Sender View:** Smooth spring animations and rotating arrows for Priority and grouped *Sender View* threads.
-- **Native Rust Engine:** Deflate + **AES-256-GCM** encrypted SQLite storage (up to 10x lighter), instant two-phase inbox startup, and 0 ms local actions.
-- **Full Antispam Control:** Configurable sensitivity, sender/subject/domain/keyword blocking, VIP allowlist, and silent post-sync background filtering.
-- **Rich Signatures & Pro Composer:** Templates, HTML formatting, per-account assignment, recipient chips, quick replies, and Undo Send.
-- **Reader Enhancements:** Customizable fonts & sizes (including HTML emails), Liquid Glass translation window, and smooth pinch-to-zoom.
-- **Xiaomi HyperIsland & Android 16 Live Updates:** Live capsule with customizable action buttons directly from Settings preview.
-- **Productivity & Adaptive Layout:** Quick empty for Trash/Spam, `.ics` calendar cards, PDF export, and 2-pane adaptive layout for tablets and foldables.
+Si GlassMail te resulta útil, puedes apoyar el proyecto de forma voluntaria:
+- [PayPal](https://paypal.me/JorgeCoronas)
+- [Ko-fi](https://ko-fi.com/jorgecoronas)
+- [GitHub Sponsors](https://github.com/sponsors/jcoronass)
 
 ---
 
-## Privacy & Security
-
-GlassMail runs **100% on-device** with no intermediate servers, no ads, and no data selling.
-
-- **Privacy Policy:** https://jcoronass.github.io/glassmail-web/privacy.html
-- **Terms of Service:** https://jcoronass.github.io/glassmail-web/terms.html
-- **Google API Limited Use:** Complies with the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy) and never uses Google Workspace / Gmail API data to train generalized AI/ML models.
-- **Support:** jcoronassd@gmail.com
-
----
-
-## Support Development
-
-[![PayPal](https://img.shields.io/badge/Donate-PayPal-0070ba?logo=paypal&logoColor=white)](https://paypal.me/JorgeCoronas)
-[![Ko-fi](https://img.shields.io/badge/Support-Ko--fi-ff5e5b?logo=ko-fi&logoColor=white)](https://ko-fi.com/jorgecoronas)
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/jcoronass)
+## 📄 Enlaces
+- [Web oficial y guía visual](https://jcoronass.github.io/glassmail-web/)
+- [Política de privacidad (Limited Use)](https://jcoronass.github.io/glassmail-web/privacy.html)
+- [Contacto](mailto:jcoronassd@gmail.com)
