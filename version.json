@@ -1,7 +1,14 @@
 {
-  "versionName": "1.8.1",
   "versionCode": 39,
-  "downloadUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.8.1/GlassMail-v1.8.1.apk",
+  "versionName": "1.8.1",
+  "releaseDate": "29 dic 2026",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.8.1/GlassMail-v1.8.1.apk",
   "sha256": "6d6bcd6ed5af6327bf92928ed4474a02b75ba940385c45ba6796358d6d235e60",
-  "releaseNotes": "GlassMail v1.8.1: 4 acciones limpias en lector (Resumir, Traducir, Fijar, Más), tarjeta compacta de privacidad e imágenes, explicación de SPF/DKIM/DMARC, Prioritarios sin duplicar en bandeja, aviso de sincronización de 2 s, tarjetas más limpias, contraste mejorado en modo claro, Suscripciones en Buzones con 'Ver todos', arreglo de Negro OLED y altura dinámica en el editor de correo (ComposeSheet)."
+  "changelog": [
+    "Lector: solo 4 acciones visibles en estilo neutro (Resumir, Traducir, Fijar, Más); Spam y Bloquear en rojo dentro de Más",
+    "Lector: tarjeta compacta de imágenes/rastreadores y explicación detallada de SPF/DKIM/DMARC al pulsar Remitente verificado",
+    "Bandeja: Prioritarios sin duplicar debajo, aviso de actualización de 2 s, sin chips de baja/rastreadores en la lista y mejor contraste en modo claro",
+    "Buzones: Prioritarios, No leídos, VIP y Con indicador visibles por defecto + Ver todos; Bajas Automáticas renombrado a Suscripciones",
+    "Ajustes y editor: corregido Negro OLED cortado y altura dinámica en ComposeSheet para no cortar el texto"
+  ]
 }
