@@ -1,14 +1,14 @@
 {
-  "versionCode": 39,
-  "versionName": "1.8.1",
+  "versionCode": 40,
+  "versionName": "1.9.0",
   "releaseDate": "29 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.8.1/GlassMail-v1.8.1.apk",
-  "sha256": "6d6bcd6ed5af6327bf92928ed4474a02b75ba940385c45ba6796358d6d235e60",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.9.0/GlassMail-v1.9.0.apk",
+  "sha256": "d46fd6c728b738cefc00e53d5d3c2bfb1386cd1a67120f051c6e51cfad236105",
   "changelog": [
-    "Lector: solo 4 acciones visibles en estilo neutro (Resumir, Traducir, Fijar, Más); Spam y Bloquear en rojo dentro de Más",
-    "Lector: tarjeta compacta de imágenes/rastreadores y explicación detallada de SPF/DKIM/DMARC al pulsar Remitente verificado",
-    "Bandeja: Prioritarios sin duplicar debajo, aviso de actualización de 2 s, sin chips de baja/rastreadores en la lista y mejor contraste en modo claro",
-    "Buzones: Prioritarios, No leídos, VIP y Con indicador visibles por defecto + Ver todos; Bajas Automáticas renombrado a Suscripciones",
-    "Ajustes y editor: corregido Negro OLED cortado y altura dinámica en ComposeSheet para no cortar el texto"
+    "Lector limpio: un solo «Resumir», 4 acciones neutras, tarjeta de código de recogida con código de barras a pantalla completa, imágenes unificadas y explicación SPF/DKIM/DMARC al pulsar",
+    "Bandeja: Prioritarios sin duplicar incluso plegados, aviso de actualización que desaparece a los 2 s y degradado lateral en la barra de filtros",
+    "Compositor: menú desplegable IA neutro, «De» separado de «Cc/Cco» y firma en gris debajo del cuerpo",
+    "Notificaciones y Cuentas: selector único de filtro, HyperIsland en lenguaje claro, Google y Microsoft principales + IMAP discreto, Avanzado y Últimos 200/500/1.000/Todo correos",
+    "Nuevas funciones: Widget de Prioritarios en inicio, importador de reglas desde FairEmail / K-9 y Modo demostración integrado"
   ]
 }
