@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="p4aEfKsygJXtjhqXXj_HHqHb1h6nCw0tN0rGnYrjmDc" />
-  <title>GlassMail — El cliente de correo Liquid Glass para Android</title>
-  <meta name="description" content="GlassMail v1.8.0: cliente de correo nativo para Android con motor en Rust, diseño Liquid Glass en modo claro y oscuro, privacidad total sin servidores propios, control antispam y soporte para Xiaomi HyperIsland." />
-  <meta property="og:title" content="GlassMail — Correo profesional, privado y ultrarrápido en Android" />
-  <meta property="og:description" content="Motor nativo Rust, diseño Liquid Glass (claro y oscuro), búsqueda instantánea FTS5, antispam local y Xiaomi HyperIsland en vivo. Sin anuncios ni servidores intermedios." />
+  <title>GlassMail — Cliente de correo Liquid Glass en Rust para Android</title>
+  <meta name="description" content="GlassMail v1.8.0: cliente de correo nativo para Android con motor en Rust, diseño Liquid Glass claro y oscuro, conexión directa sin servidores intermedios, antispam local y soporte para Xiaomi HyperIsland." />
+  <meta property="og:title" content="GlassMail — Cliente de correo en Rust para Android" />
+  <meta property="og:description" content="Motor nativo Rust, diseño Liquid Glass (claro y oscuro), búsqueda instantánea FTS5, antispam local y Xiaomi HyperIsland en vivo. Sin anuncios ni servidores propios." />
   <meta property="og:image" content="https://jcoronass.github.io/glassmail-web/screenshots/light-inbox.png" />
   <meta property="og:type" content="website" />
   <style>
@@ -695,9 +695,9 @@
     <section class="hero">
       <div>
         <span class="eyebrow"><span class="dot"></span>GlassMail v1.8.0 · Android</span>
-        <h1>El correo que siempre debió existir en <span class="gradient-text">Android</span>.</h1>
+        <h1>Correo nativo en <span class="gradient-text">Rust</span>, sin servidores propios.</h1>
         <p class="lead">
-          Diseño <strong>Liquid Glass</strong> en modo claro y oscuro, motor nativo en <strong>Rust</strong>, privacidad absoluta sin servidores intermedios, antispam inteligente e integración en vivo con <strong>Xiaomi HyperIsland</strong>.
+          Cliente de correo para Android con interfaz <strong>Liquid Glass</strong> (claro y oscuro), conexión directa cifrada TLS/OAuth, índice local FTS5, control antispam configurable e integración en vivo con <strong>Xiaomi HyperIsland</strong>.
         </p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="https://github.com/jcoronass/glassmail-web/releases/download/v1.8.0/GlassMail-v1.8.0.apk">
@@ -710,7 +710,7 @@
         <div class="hero-meta">
           <span>🔒 AES-256-GCM local</span>
           <span>🚫 Sin anuncios ni rastreo</span>
-          <span>💎 Próximamente en Google Play (pago único)</span>
+          <span>💶 Google Play previsto: 4,99 € (pago único)</span>
         </div>
       </div>
 
@@ -936,8 +936,8 @@
     <section id="comparativa">
       <div class="section-head">
         <span class="eyebrow">Comparativa</span>
-        <h2>¿Por qué cambiar a GlassMail?</h2>
-        <p>Las funciones de las mejores apps de pago, sin enviar tus correos a servidores de terceros.</p>
+        <h2>GlassMail frente a las mejores alternativas en Android.</h2>
+        <p>Comparación objetiva con clientes en la nube y clientes locales de referencia.</p>
       </div>
       <div class="table-card">
         <table>
@@ -945,31 +945,35 @@
             <tr>
               <th>Característica</th>
               <th class="col-glass">GlassMail</th>
-              <th class="center">Gmail</th>
-              <th class="center">Outlook</th>
-              <th class="center">Clientes clásicos</th>
+              <th class="center">FairEmail</th>
+              <th class="center">K-9 / Thunderbird</th>
+              <th class="center">Spark</th>
+              <th class="center">Gmail / Outlook</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>Sin servidores intermedios (conexión directa)</td>
+              <td>Conexión directa sin servidor intermedio</td>
               <td class="col-glass"><span class="yes">✓ Sí</span></td>
-              <td class="center"><span class="no">✗ No</span></td>
-              <td class="center"><span class="no">✗ No</span></td>
               <td class="center"><span class="yes">✓ Sí</span></td>
+              <td class="center"><span class="yes">✓ Sí</span></td>
+              <td class="center"><span class="no">✗ Nube propia</span></td>
+              <td class="center"><span class="no">✗ Nube propia</span></td>
             </tr>
             <tr>
-              <td>Motor nativo en Rust + búsqueda FTS5 instantánea</td>
+              <td>Motor nativo en Rust + FTS5 local</td>
               <td class="col-glass"><span class="yes">✓ Sí</span></td>
-              <td class="center"><span class="no">✗ No</span></td>
-              <td class="center"><span class="no">✗ No</span></td>
+              <td class="center"><span class="no">✗ Java/Kotlin</span></td>
+              <td class="center"><span class="no">✗ Kotlin</span></td>
+              <td class="center"><span class="no">✗ Nube</span></td>
               <td class="center"><span class="no">✗ No</span></td>
             </tr>
             <tr>
               <td>Diseño Liquid Glass (Claro y Oscuro)</td>
               <td class="col-glass"><span class="yes">✓ Sí</span></td>
-              <td class="center"><span class="no">✗ No</span></td>
-              <td class="center"><span class="no">✗ No</span></td>
+              <td class="center"><span class="no">✗ Material clásico</span></td>
+              <td class="center"><span class="no">✗ Material 3</span></td>
+              <td class="center"><span class="partial">Minimalista</span></td>
               <td class="center"><span class="no">✗ No</span></td>
             </tr>
             <tr>
@@ -978,41 +982,47 @@
               <td class="center"><span class="no">✗ No</span></td>
               <td class="center"><span class="no">✗ No</span></td>
               <td class="center"><span class="no">✗ No</span></td>
+              <td class="center"><span class="no">✗ No</span></td>
             </tr>
             <tr>
               <td>Bloqueo de rastreadores y limpieza de enlaces</td>
               <td class="col-glass"><span class="yes">✓ Automático</span></td>
+              <td class="center"><span class="yes">✓ Muy completo</span></td>
+              <td class="center"><span class="partial">Básico</span></td>
               <td class="center"><span class="no">✗ No</span></td>
               <td class="center"><span class="no">✗ No</span></td>
-              <td class="center"><span class="partial">Parcial</span></td>
             </tr>
             <tr>
               <td>Control Antispam local + SPF / DKIM / DMARC</td>
-              <td class="col-glass"><span class="yes">✓ Completo</span></td>
+              <td class="col-glass"><span class="yes">✓ Configurable</span></td>
+              <td class="center"><span class="partial">Reglas</span></td>
+              <td class="center"><span class="no">✗ Servidor</span></td>
+              <td class="center"><span class="partial">Nube</span></td>
               <td class="center"><span class="partial">Solo nube</span></td>
-              <td class="center"><span class="partial">Solo nube</span></td>
-              <td class="center"><span class="partial">Básico</span></td>
             </tr>
             <tr>
-              <td>Sin publicidad en la bandeja de entrada</td>
+              <td>Sin publicidad en la bandeja</td>
               <td class="col-glass"><span class="yes">✓ Nunca</span></td>
-              <td class="center"><span class="no">✗ Anuncios</span></td>
-              <td class="center"><span class="no">✗ Anuncios</span></td>
               <td class="center"><span class="yes">✓ Sí</span></td>
+              <td class="center"><span class="yes">✓ Sí</span></td>
+              <td class="center"><span class="yes">✓ Sí</span></td>
+              <td class="center"><span class="no">✗ Anuncios</span></td>
             </tr>
             <tr>
-              <td>Tamaño optimizado (R8)</td>
+              <td>Tamaño aproximado</td>
               <td class="col-glass"><span class="yes">20,1 MB</span></td>
-              <td class="center">&gt; 120 MB</td>
-              <td class="center">&gt; 180 MB</td>
-              <td class="center">40–90 MB</td>
+              <td class="center">~35 MB</td>
+              <td class="center">~28 MB</td>
+              <td class="center">&gt; 130 MB</td>
+              <td class="center">120–180 MB</td>
             </tr>
             <tr>
-              <td>Modelo de licencia</td>
-              <td class="col-glass"><span class="yes">Pago único / Gratis GH</span></td>
-              <td class="center">Datos / Ads</td>
+              <td>Modelo de precio</td>
+              <td class="col-glass"><span class="yes">4,99 € pago único (Play) / Gratis GH</span></td>
+              <td class="center">Gratis + Pro único</td>
+              <td class="center">Gratis (donaciones)</td>
               <td class="center">Suscripción</td>
-              <td class="center">Variable</td>
+              <td class="center">Datos / Suscripción</td>
             </tr>
           </tbody>
         </table>
@@ -1022,25 +1032,25 @@
     <!-- SECURITY ARCHITECTURE -->
     <section id="seguridad">
       <div class="section-head">
-        <span class="eyebrow">Arquitectura y privacidad</span>
-        <h2>Tus correos se quedan únicamente en tu teléfono.</h2>
-        <p>Diseñado desde cero con principios de mínima exposición de datos.</p>
+        <span class="eyebrow">Arquitectura, privacidad e IA</span>
+        <h2>Dónde se procesan tus datos y la IA.</h2>
+        <p>Sin cajas negras: separación clara entre el motor local en tu dispositivo y cualquier función opcional.</p>
       </div>
       <div class="grid-3">
         <div class="glass-card">
           <div class="card-icon">🦀</div>
-          <h3>Núcleo nativo en Rust</h3>
-          <p>El parseo MIME, el índice FTS5, el escaneo antispam y las conexiones IMAP/SMTP se ejecutan en Rust compilado vía UniFFI para máxima velocidad y seguridad de memoria.</p>
+          <h3>Prioritarios: 100 % local en Rust</h3>
+          <p>La clasificación de <strong>Prioritarios</strong> y las reglas antispam se ejecutan localmente en tu móvil con Rust y aprenden de tus marcas manuales. Ningún correo se envía a servidores propios.</p>
+        </div>
+        <div class="glass-card">
+          <div class="card-icon">✨</div>
+          <h3>Resúmenes e IA: modo local o BYOK</h3>
+          <p>Por defecto los resúmenes funcionan en modo local en Rust. Si activas un proveedor externo con tu propia clave API (por ejemplo <strong>Google Gemini</strong>), solo el texto del correo que pidas resumir o traducir se envía directamente desde tu móvil a ese proveedor.</p>
         </div>
         <div class="glass-card">
           <div class="card-icon">🔐</div>
-          <h3>Cifrado AES-256-GCM</h3>
-          <p>Los tokens OAuth 2.0 (con PKCE) y credenciales IMAP se cifran con claves protegidas en hardware por Android Keystore. Bloqueo biométrico opcional.</p>
-        </div>
-        <div class="glass-card">
-          <div class="card-icon">🛡️</div>
-          <h3>Escudo antiphishing y rastreo</h3>
-          <p>Limpieza automática de parámetros <code>utm_*</code>, <code>fbclid</code> y <code>gclid</code>, aviso ante enlaces engañosos y verificación SPF/DKIM/DMARC en cada mensaje.</p>
+          <h3>AES-256-GCM y escudo de enlaces</h3>
+          <p>Credenciales IMAP y tokens OAuth 2.0 (PKCE) cifrados en Android Keystore. Limpieza automática de parámetros <code>utm_*</code>, <code>fbclid</code> y <code>gclid</code> y verificación SPF/DKIM/DMARC.</p>
         </div>
       </div>
     </section>
@@ -1050,6 +1060,9 @@
       <span class="eyebrow">Edición GitHub · Compilación 38</span>
       <h2 style="margin-top:14px;">Prueba GlassMail v1.8.0 hoy mismo.</h2>
       <p>Compatible con Android 8.0 o superior. Funciona con Gmail (OAuth 2.0), Outlook/Hotmail e IMAP/SMTP estándar.</p>
+      <div style="max-width:680px;margin:0 auto 22px;padding:12px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--border-strong);font-size:0.88rem;color:var(--text-muted);text-align:left;">
+        <strong>Aviso sobre Gmail (verificación OAuth en curso):</strong> mientras Google completa la revisión de los permisos <code>gmail.modify</code> y <code>gmail.send</code>, el inicio de sesión de Gmail puede mostrar la pantalla de <em>«App no verificada»</em> y tiene un límite temporal de 100 usuarios. Las cuentas de <strong>Outlook/Hotmail</strong> e <strong>IMAP/SMTP</strong> funcionan sin ningún límite.
+      </div>
       <div class="hero-cta" style="justify-content:center; margin-bottom:10px;">
         <a class="btn btn-primary" href="https://github.com/jcoronass/glassmail-web/releases/download/v1.8.0/GlassMail-v1.8.0.apk">
           ⬇ Descargar GlassMail-v1.8.0.apk
@@ -1058,6 +1071,11 @@
           Notas de la versión
         </a>
       </div>
+      <p style="font-size:0.88rem;margin:12px auto 0;">
+        <strong>Precio previsto en Google Play:</strong> 4,99 € (pago único, sin suscripciones) ·
+        <a href="privacy.html" style="text-decoration:underline;color:var(--accent);">Política de privacidad</a> ·
+        Soporte: <a href="mailto:jcoronassd@gmail.com" style="text-decoration:underline;color:var(--accent);">jcoronassd@gmail.com</a>
+      </p>
       <div class="sha-pill">
         SHA-256: 41c1978f0c6e24f0a96a2f074e3c32c7a0bf0cc06624a1c60886f44e901d6c1a
       </div>
@@ -1076,12 +1094,20 @@
       </div>
       <div class="faq-list">
         <details class="faq" open>
+          <summary>¿Qué ocurre con Gmail mientras no se aprueba la verificación OAuth?</summary>
+          <p>La solicitud de verificación de Google (<code>gmail.modify</code> y <code>gmail.send</code>) está en proceso de revisión. Hasta que Google la apruebe, al conectar una cuenta de Gmail puede aparecer el aviso estándar de <em>«App no verificada»</em> y existe un límite temporal de 100 cuentas de Gmail. Outlook/Hotmail y cualquier servidor IMAP/SMTP no tienen esta limitación.</p>
+        </details>
+        <details class="faq">
+          <summary>¿Dónde se procesan la clasificación de Prioritarios y los resúmenes?</summary>
+          <p>La clasificación de <strong>Prioritarios</strong> y el filtrado antispam se ejecutan 100 % en local con el motor en Rust. Los resúmenes y la asistencia de redacción funcionan en modo local por defecto; solo se envían datos a un proveedor externo (por ejemplo Google Gemini) si tú configuras tu propia clave API en Ajustes.</p>
+        </details>
+        <details class="faq">
           <summary>¿GlassMail lee o guarda mis correos en algún servidor?</summary>
           <p>No. GlassMail no tiene servidores propios. Tu teléfono se conecta directamente por TLS con Gmail, Outlook o tu servidor IMAP/SMTP, y todo el índice se almacena de forma local y cifrada en tu dispositivo.</p>
         </details>
         <details class="faq">
           <summary>¿Qué diferencia hay entre la versión de GitHub y la de Google Play?</summary>
-          <p>Ambas comparten el mismo motor y diseño Liquid Glass. La versión de GitHub incluye autoactualizador OTA y enlaces voluntarios de apoyo. La versión de Google Play se publicará como app de pago único, sin autoactualizador ni enlaces externos de pago.</p>
+          <p>Ambas comparten el mismo motor y diseño Liquid Glass. La versión de GitHub es gratuita e incluye autoactualizador OTA y enlaces voluntarios de apoyo. La versión de Google Play tendrá un precio previsto de <strong>4,99 € (pago único)</strong>, sin autoactualizador ni enlaces externos de pago.</p>
         </details>
         <details class="faq">
           <summary>¿Funciona Xiaomi HyperIsland en cualquier móvil?</summary>
