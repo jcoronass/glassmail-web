@@ -1,14 +1,12 @@
 {
-  "versionCode": 40,
-  "versionName": "1.9.0",
+  "versionCode": 44,
+  "versionName": "1.9.4",
   "releaseDate": "29 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.9.0/GlassMail-v1.9.0.apk",
-  "sha256": "d46fd6c728b738cefc00e53d5d3c2bfb1386cd1a67120f051c6e51cfad236105",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.9.4/GlassMail-v1.9.4.apk",
+  "sha256": "b5349077c8228c3fc2640ef58557fa10633f5f757c289a06b7673c9ec2783ac8",
   "changelog": [
-    "Lector limpio: un solo «Resumir», 4 acciones neutras, tarjeta de código de recogida con código de barras a pantalla completa, imágenes unificadas y explicación SPF/DKIM/DMARC al pulsar",
-    "Bandeja: Prioritarios sin duplicar incluso plegados, aviso de actualización que desaparece a los 2 s y degradado lateral en la barra de filtros",
-    "Compositor: menú desplegable IA neutro, «De» separado de «Cc/Cco» y firma en gris debajo del cuerpo",
-    "Notificaciones y Cuentas: selector único de filtro, HyperIsland en lenguaje claro, Google y Microsoft principales + IMAP discreto, Avanzado y Últimos 200/500/1.000/Todo correos",
-    "Nuevas funciones: Widget de Prioritarios en inicio, importador de reglas desde FairEmail / K-9 y Modo demostración integrado"
+    "Lector: cápsula superior Liquid Glass unificada sin fondo con Resumir, Traducir, VIP, flechas y desplegable Más (como el dock de la bandeja)",
+    "Lector: autoajuste proporcional de correos HTML (Correos Express, AliExpress y tablas anchas) sin romper columnas ni ampliar el texto",
+    "Lector: scroll continuo al terminar el contenido HTML para seguir bajando toda la ventana sin atascos"
   ]
 }
