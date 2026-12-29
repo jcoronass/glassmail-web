@@ -1,12 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "1.8.0",
-  "releaseDate": "26 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.8.0/GlassMail-v1.8.0.apk",
-  "sha256": "41c1978f0c6e24f0a96a2f074e3c32c7a0bf0cc06624a1c60886f44e901d6c1a",
-  "changelog": [
-    "Transiciones laterales push/pop estilo iOS en todos los submenús de Ajustes",
-    "Grupos por remitente (Sender View) y Prioritarios sin recuadro oscuro, con resorte y flecha giratoria",
-    "Dock superior cristal con transiciones sedosas y paquete Google Play AAB sincronizado"
-  ]
+  "versionName": "1.8.1",
+  "versionCode": 39,
+  "downloadUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.8.1/GlassMail-v1.8.1.apk",
+  "sha256": "6d6bcd6ed5af6327bf92928ed4474a02b75ba940385c45ba6796358d6d235e60",
+  "releaseNotes": "GlassMail v1.8.1: 4 acciones limpias en lector (Resumir, Traducir, Fijar, Más), tarjeta compacta de privacidad e imágenes, explicación de SPF/DKIM/DMARC, Prioritarios sin duplicar en bandeja, aviso de sincronización de 2 s, tarjetas más limpias, contraste mejorado en modo claro, Suscripciones en Buzones con 'Ver todos', arreglo de Negro OLED y altura dinámica en el editor de correo (ComposeSheet)."
 }
