@@ -9,13 +9,13 @@
 [![Web oficial](https://img.shields.io/badge/Web%20oficial-jcoronass.github.io-7c3aed)](https://jcoronass.github.io/glassmail-web/)
 
 🌐 **[Visita la web comercial completa y guía interactiva →](https://jcoronass.github.io/glassmail-web/)**  
-⬇ **[Descargar GlassMail v1.8.0 APK (20,12 MB)](https://github.com/jcoronass/glassmail-web/releases/download/v1.8.0/GlassMail-v1.8.0.apk)**
+⬇ **[Descargar GlassMail v1.9.4 APK (20,14 MB)](https://github.com/jcoronass/glassmail-web/releases/download/v1.9.4/GlassMail-v1.9.4.apk)**
 
 ---
 
-## ✨ Guía visual de características (v1.8.0 · Datos demo)
+## ✨ Guía visual de características (v1.9.4 · Modo demostración)
 
-Todas las capturas han sido tomadas en **GlassMail v1.8.0** en español utilizando un entorno de demostración 100 % sintético (cero correos personales).
+Todas las capturas han sido tomadas en **GlassMail v1.9.4** en español utilizando el modo de demostración integrado (cero correos personales).
 
 ### 1. Bandeja Unificada y Dock flotante Liquid Glass
 Unifica tus cuentas de **Gmail (OAuth 2.0)**, **Outlook/Hotmail** e **IMAP/SMTP** con categorías inteligentes, filtros rápidos, sección desplegable **Prioritarios (IA)** y copia en 1 toque de códigos OTP (2FA). Al deslizar, la cabecera se compacta en una **cápsula flotante de cristal** con el menú `Todos ▾`, búsqueda y selección múltiple.
@@ -26,12 +26,21 @@ Unifica tus cuentas de **Gmail (OAuth 2.0)**, **Outlook/Hotmail** e **IMAP/SMTP*
 
 ---
 
-### 2. Lector avanzado, Privacidad Rust y SPF/DKIM/DMARC
-El motor nativo en **Rust** bloquea rastreadores antes de renderizar el correo, muestra el sello **Remitente verificado (SPF/DKIM/DMARC)**, añade botones inteligentes (*Seguir envío*, *Calendario*, *PDF / Imprimir*, *Fijar*), **traducción en ventana flotante** y **respuestas rápidas inline**.
+### 2. Lector avanzado con cápsula superior Liquid Glass y SPF/DKIM/DMARC
+Cápsula superior flotante unificada (`< Bandeja`, Resumir, Traducir, VIP, navegación y desplegable `⋯`), bloqueo de rastreadores en **Rust**, sello táctil **Remitente verificado (SPF/DKIM/DMARC)**, **tarjeta de código de recogida** con código de barras a pantalla completa, autoajuste proporcional de correos HTML y **respuestas rápidas inline**.
 
 | Modo Claro | Modo Oscuro |
 | :---: | :---: |
 | <img src="screenshots/light-reader.png" width="240" alt="Lector de correos Claro" /> | <img src="screenshots/dark-reader.png" width="240" alt="Lector de correos Oscuro" /> |
+
+---
+
+### 3. Compositor profesional con formato HTML, IA neutra y Plantillas
+Cuenta `De:` separada de `Cc/Cco`, menú desplegable neutro `IA · Mejorar texto ▾`, barra de formato enriquecido, plantillas rápidas y firma separada en gris debajo del cuerpo.
+
+| Modo Claro | Modo Oscuro |
+| :---: | :---: |
+| <img src="screenshots/light-compose.png" width="240" alt="Compositor Claro" /> | <img src="screenshots/dark-compose.png" width="240" alt="Compositor Oscuro" /> |
 
 ---
 
@@ -89,11 +98,12 @@ La edición de GitHub integra comprobador de actualizaciones firmadas con R8 act
 
 ---
 
-## 📦 Descarga e integridad (v1.8.0 · Build 38)
+## 📦 Descarga e integridad (v1.9.4 · Build 44)
 
-- **APK (GitHub):** [GlassMail-v1.8.0.apk](https://github.com/jcoronass/glassmail-web/releases/download/v1.8.0/GlassMail-v1.8.0.apk) (`20,12 MB`)
-- **SHA-256:** `41c1978f0c6e24f0a96a2f074e3c32c7a0bf0cc06624a1c60886f44e901d6c1a`
-- **Google Play:** Próximamente como app de pago único (sin autoactualizador ni enlaces externos).
+- **APK (GitHub):** [GlassMail-v1.9.4.apk](https://github.com/jcoronass/glassmail-web/releases/download/v1.9.4/GlassMail-v1.9.4.apk) (`20,14 MB`)
+- **SHA-256:** `b5349077c8228c3fc2640ef58557fa10633f5f757c289a06b7673c9ec2783ac8`
+- **Google Play:** Precio previsto **4,99 € (pago único)**, sin autoactualizador ni enlaces externos.
+- **Aviso OAuth Gmail:** Mientras Google finaliza la verificación de permisos de Gmail, puede mostrarse el aviso temporal de «App no verificada» y un límite de 100 usuarios de Gmail. Outlook/Hotmail e IMAP/SMTP funcionan sin límite.
 
 ---
 
