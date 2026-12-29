@@ -1,12 +1,14 @@
 {
-  "versionCode": 44,
-  "versionName": "1.9.4",
+  "versionCode": 45,
+  "versionName": "1.9.5",
   "releaseDate": "29 dic 2026",
-  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.9.4/GlassMail-v1.9.4.apk",
-  "sha256": "b5349077c8228c3fc2640ef58557fa10633f5f757c289a06b7673c9ec2783ac8",
+  "apkUrl": "https://github.com/jcoronass/glassmail-web/releases/download/v1.9.5/GlassMail-v1.9.5.apk",
+  "sha256": "2e12a0d43c903e2efe00dea0ebfe1839ec8e1d2af1f96907ea33b2d9b77f3c60",
   "changelog": [
-    "Lector: cápsula superior Liquid Glass unificada sin fondo con Resumir, Traducir, VIP, flechas y desplegable Más (como el dock de la bandeja)",
-    "Lector: autoajuste proporcional de correos HTML (Correos Express, AliExpress y tablas anchas) sin romper columnas ni ampliar el texto",
-    "Lector: scroll continuo al terminar el contenido HTML para seguir bajando toda la ventana sin atascos"
+    "Transiciones sin texto fantasma en cabecera/dock de bandeja, Buzones, Ajustes y lector de correo",
+    "Aviso de actualización de 2 s que no reaparece al volver a la bandeja ni tapa correos",
+    "Filtro «No leídos» coherente 1:1 con el indicador de correo no leído",
+    "Tarjeta compacta «Seguir envío» y aviso completo de imágenes bloqueadas y rastreadores sin truncar",
+    "«Negro OLED» visible al completo en Apariencia y traducción no bloqueante con píldora «Traduciendo…»"
   ]
 }
