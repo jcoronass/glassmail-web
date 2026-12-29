@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="p4aEfKsygJXtjhqXXj_HHqHb1h6nCw0tN0rGnYrjmDc" />
   <title>GlassMail — Cliente de correo Liquid Glass en Rust para Android</title>
-  <meta name="description" content="GlassMail v1.8.0: cliente de correo nativo para Android con motor en Rust, diseño Liquid Glass claro y oscuro, conexión directa sin servidores intermedios, antispam local y soporte para Xiaomi HyperIsland." />
+  <meta name="description" content="GlassMail v1.9.4: cliente de correo nativo para Android con motor en Rust, diseño Liquid Glass claro y oscuro, conexión directa sin servidores intermedios, antispam local y soporte para Xiaomi HyperIsland." />
   <meta property="og:title" content="GlassMail — Cliente de correo en Rust para Android" />
   <meta property="og:description" content="Motor nativo Rust, diseño Liquid Glass (claro y oscuro), búsqueda instantánea FTS5, antispam local y Xiaomi HyperIsland en vivo. Sin anuncios ni servidores propios." />
   <meta property="og:image" content="https://jcoronass.github.io/glassmail-web/screenshots/light-inbox.png" />
@@ -753,7 +753,7 @@
       <div class="section-head">
         <span class="eyebrow">Guía visual completa</span>
         <h2>Cada función diseñada al milímetro.</h2>
-        <p>Todas las capturas son reales de <strong>GlassMail v1.8.0</strong> en español con datos de demostración. Cambia entre <strong>Claro</strong> y <strong>Oscuro</strong> para ver cómo cobra vida el cristal.</p>
+        <p>Todas las capturas son reales de <strong>GlassMail v1.9.4</strong> en español con el modo demostración integrado (cero correos personales). Cambia entre <strong>Claro</strong> y <strong>Oscuro</strong> para ver cómo cobra vida el cristal.</p>
         <div class="mode-switcher" role="group" aria-label="Tema de las capturas">
           <button class="mode-btn active" type="button" data-shot-mode="light">☀️ Modo Claro</button>
           <button class="mode-btn" type="button" data-shot-mode="dark">🌙 Modo Oscuro</button>
@@ -769,9 +769,9 @@
             <h3>Todas tus cuentas en una sola bandeja que respira.</h3>
             <p>Unifica Gmail, Outlook/Hotmail e IMAP/SMTP con categorías automáticas, filtros rápidos en una sola barra y una cabecera que se transforma en una <strong>cápsula flotante de cristal</strong> al deslizar para darte el máximo espacio de lectura.</p>
             <ul class="check-list">
-              <li>Categorías inteligentes (Personal, Transacciones, Novedades, Promociones) + 5 filtros rápidos.</li>
-              <li>Sección desplegable <strong>Prioritarios (IA)</strong> con físicas de resorte sin recuadros de pulsación.</li>
-              <li>Copia instantánea de códigos OTP (2FA) en 1 toque directamente desde la lista.</li>
+              <li>Categorías inteligentes (Personal, Transacciones, Novedades, Promociones) + barra de filtros con degradado lateral.</li>
+              <li>Sección desplegable <strong>Prioritarios (IA)</strong> sin duplicar correos en la lista general y con <strong>Widget de Prioritarios</strong> en inicio.</li>
+              <li>Copia instantánea de códigos OTP (2FA) y aviso de sincronización que desaparece solo a los 2 s sin tapar mensajes.</li>
               <li>Dock superior flotante con selector <code>Todos ▾</code>, búsqueda y selección múltiple.</li>
             </ul>
           </div>
@@ -798,10 +798,10 @@
             <h3>Lee sin rastreadores, verifica remitentes y actúa en un toque.</h3>
             <p>El motor en Rust limpia rastreadores antes de mostrar el correo, valida las firmas del servidor y destaca acciones útiles como seguimiento de pedidos, adjuntos PDF y respuestas rápidas sugeridas.</p>
             <ul class="check-list">
-              <li>Sello <strong>Remitente verificado (SPF/DKIM/DMARC)</strong> y bloqueo automático de píxeles espía.</li>
-              <li>Botones contextuales: <em>Seguir envío</em>, <em>Calendario</em>, <em>PDF / Imprimir</em> y <em>Fijar</em>.</li>
-              <li><strong>Traducción flotante</strong> en hoja Liquid Glass, zoom pellizcando suave y fuentes personalizables.</li>
-              <li>Respuestas rápidas inline al pie del hilo sin abrir el compositor completo.</li>
+              <li><strong>Cápsula superior flotante Liquid Glass</strong> unificada con Resumir, Traducir, VIP, navegación y desplegable <code>⋯</code> con todas las acciones.</li>
+              <li>Sello táctil <strong>Remitente verificado (SPF/DKIM/DMARC)</strong> con explicación detallada y bloqueo automático de píxeles espía.</li>
+              <li><strong>Tarjeta de código de recogida</strong> con copiar, compartir y código de barras a pantalla completa.</li>
+              <li>Autoajuste proporcional de correos HTML, <strong>traducción flotante</strong>, zoom suave y respuestas rápidas inline.</li>
             </ul>
           </div>
           <div class="guide-media">
@@ -814,10 +814,33 @@
           </div>
         </article>
 
-        <!-- 03: Instant FTS5 Search -->
+        <!-- 02b: Redesigned ComposeSheet -->
         <article class="guide-row">
           <div class="guide-copy">
-            <span class="guide-num">03 · Búsqueda Instantánea FTS5</span>
+            <span class="guide-num">03 · Compositor profesional & Plantillas</span>
+            <h3>Redacta con formato HTML, plantillas y asistencia IA sin distracciones.</h3>
+            <p>Un compositor limpio que separa la cuenta de envío (<code>De:</code>) de <code>Cc/Cco</code>, mantiene el cursor siempre arriba antes de tu firma en gris y agrupa las herramientas de IA en un menú desplegable neutro.</p>
+            <ul class="check-list">
+              <li>Menú desplegable <strong>IA · Mejorar texto ▾</strong> (Corregir, Profesional, Cercano, Conciso, Redactar desde idea).</li>
+              <li>Barra de formato enriquecido (negrita, cursiva, subrayado, listas, citas, enlaces e imágenes) y <strong>Plantillas</strong> rápidas.</li>
+              <li>Firma visualmente separada en gris debajo del cuerpo y añadida automáticamente al enviar.</li>
+              <li>Envío programado, cuenta atrás de <em>«Deshacer envío»</em> y control de peso de adjuntos (25 MB).</li>
+            </ul>
+          </div>
+          <div class="guide-media">
+            <div>
+              <div class="phone-frame">
+                <img class="theme-shot" data-light="screenshots/light-compose.png" data-dark="screenshots/dark-compose.png" src="screenshots/light-compose.png" alt="Compositor de correo GlassMail v1.9.4 en modo claro y oscuro" />
+              </div>
+              <div class="phone-caption">Compositor · IA neutra, HTML y Plantillas</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04: Instant FTS5 Search -->
+        <article class="guide-row reverse">
+          <div class="guide-copy">
+            <span class="guide-num">04 · Búsqueda Instantánea FTS5</span>
             <h3>Encuentra cualquier factura o correo en milisegundos.</h3>
             <p>Con un índice SQLite <strong>FTS5</strong> nativo en Rust, buscar entre miles de mensajes es instantáneo incluso sin conexión. Combina filtros por cuenta, estado y rango de fechas con un solo toque.</p>
             <ul class="check-list">
@@ -837,10 +860,10 @@
           </div>
         </article>
 
-        <!-- 04: Notifications & Xiaomi HyperIsland -->
-        <article class="guide-row reverse">
+        <!-- 05: Notifications & Xiaomi HyperIsland -->
+        <article class="guide-row">
           <div class="guide-copy">
-            <span class="guide-num">04 · Notificaciones & Xiaomi HyperIsland</span>
+            <span class="guide-num">05 · Notificaciones & Xiaomi HyperIsland</span>
             <h3>Toca un botón en la vista previa y personalízalo al instante.</h3>
             <p>Diseña cómo se comportan tus notificaciones directamente sobre la vista previa en vivo. GlassMail es de los primeros clientes Android con soporte nativo para la <strong>Xiaomi HyperIsland (HyperOS 3/4)</strong> y Android 16 Live Updates.</p>
             <ul class="check-list">
@@ -860,10 +883,10 @@
           </div>
         </article>
 
-        <!-- 05: Anti-Spam Control -->
-        <article class="guide-row">
+        <!-- 06: Anti-Spam Control -->
+        <article class="guide-row reverse">
           <div class="guide-copy">
-            <span class="guide-num">05 · Control Antispam Profesional</span>
+            <span class="guide-num">06 · Control Antispam Profesional</span>
             <h3>Una bandeja limpia sin depender de la nube de nadie.</h3>
             <p>Toma el control total con 4 niveles de sensibilidad, análisis silencioso automático tras cada sincronización y listas locales de bloqueo y confianza VIP.</p>
             <ul class="check-list">
@@ -883,10 +906,10 @@
           </div>
         </article>
 
-        <!-- 06: Rich Signature Editor -->
-        <article class="guide-row reverse">
+        <!-- 07: Rich Signature Editor -->
+        <article class="guide-row">
           <div class="guide-copy">
-            <span class="guide-num">06 · Editor de Firmas Enriquecido</span>
+            <span class="guide-num">07 · Editor de Firmas Enriquecido</span>
             <h3>Tu firma profesional HTML lista para cada cuenta.</h3>
             <p>Crea firmas distintas para tu correo personal y de trabajo con plantillas, tipografías, formato completo e inyección automática tanto en correos nuevos como en respuestas.</p>
             <ul class="check-list">
@@ -906,25 +929,25 @@
           </div>
         </article>
 
-        <!-- 07: Updates & Independent Development -->
-        <article class="guide-row">
+        <!-- 08: Updates, Migration & Demo Mode -->
+        <article class="guide-row reverse">
           <div class="guide-copy">
-            <span class="guide-num">07 · Actualizaciones OTA & Transparencia</span>
-            <h3>Siempre al día, firmado y sin intermediarios.</h3>
-            <p>La edición de GitHub incluye comprobador de actualizaciones integrado con registro de cambios y soporte voluntario. La edición de Google Play llegará sin enlaces externos ni autoactualizador como app de pago único.</p>
+            <span class="guide-num">08 · Migración, Modo Demo & Actualizaciones OTA</span>
+            <h3>Empieza en segundos, importa desde FairEmail o K-9 y pruébala sin cuentas reales.</h3>
+            <p>Incluye <strong>Modo demostración</strong> integrado para explorar Prioritarios, HyperIsland y bloqueo de rastreadores sin conectar tu correo real, además de importador de reglas desde FairEmail y K-9 Mail.</p>
             <ul class="check-list">
               <li>Compilación firmada con R8 activado (<strong>20,1 MB</strong> APK / <strong>15,0 MB</strong> AAB).</li>
-              <li>Comprobación automática opcional de nuevas versiones desde GitHub Releases.</li>
-              <li>Proyecto independiente: cero venta de datos, cero publicidad y cero rastreadores.</li>
-              <li>Apoyo opcional vía PayPal, Ko-fi o GitHub Sponsors.</li>
+              <li>Importador de bloqueos, VIP y reglas desde copias de <strong>FairEmail / K-9 Mail</strong>.</li>
+              <li>Modo demostración en 1 toque desde Ajustes para evaluar toda la interfaz sin exponer tus cuentas.</li>
+              <li>Comprobación automática opcional de nuevas versiones desde GitHub Releases y apoyo voluntario.</li>
             </ul>
           </div>
           <div class="guide-media">
             <div>
               <div class="phone-frame">
-                <img class="theme-shot" data-light="screenshots/light-updates.png" data-dark="screenshots/dark-updates.png" src="screenshots/light-updates.png" alt="Actualizaciones GlassMail v1.8.0 y apoyo al desarrollo" />
+                <img class="theme-shot" data-light="screenshots/light-updates.png" data-dark="screenshots/dark-updates.png" src="screenshots/light-updates.png" alt="Actualizaciones GlassMail y apoyo al desarrollo" />
               </div>
-              <div class="phone-caption">Actualizaciones v1.8.0 · Canal GitHub</div>
+              <div class="phone-caption">Actualizaciones OTA · Canal GitHub</div>
             </div>
           </div>
         </article>
